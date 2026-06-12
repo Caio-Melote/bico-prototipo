@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rede</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&amp;family=Sora:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "background": "#fafafc",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-high": "#e5e7f9",
+                    "error-container": "#ffdad6",
+                    "surface-container-highest": "#dfe1f3",
+                    "on-secondary-fixed": "#00201b",
+                    "secondary": "#006b5e",
+                    "tertiary-fixed": "#dbe2f9",
+                    "on-secondary": "#ffffff",
+                    "outline": "#787585",
+                    "on-tertiary-container": "#dbe1f9",
+                    "on-primary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "secondary-fixed-dim": "#64dac5",
+                    "on-tertiary-fixed-variant": "#404659",
+                    "on-secondary-container": "#006f62",
+                    "primary-fixed-dim": "#c5c0ff",
+                    "on-tertiary-fixed": "#141b2c",
+                    "on-surface-variant": "#474554",
+                    "surface-tint": "#5549d0",
+                    "outline-variant": "#c8c4d6",
+                    "surface": "#ffffff",
+                    "on-surface": "#1b2233",
+                    "tertiary-container": "#5d6478",
+                    "surface-variant": "#dfe1f3",
+                    "primary-fixed": "#e3dfff",
+                    "surface-container": "#ebedff",
+                    "inverse-on-surface": "#eff0ff",
+                    "surface-bright": "#fafafc",
+                    "on-primary-container": "#e2deff",
+                    "tertiary": "#454c5f",
+                    "surface-dim": "#d7d9eb",
+                    "secondary-container": "#7ff3de",
+                    "inverse-surface": "#2d303d",
+                    "primary": "#5b4fd6",
+                    "primary-container": "#5b4fd6",
+                    "on-primary-fixed-variant": "#3d2cb8",
+                    "error": "#ba1a1a",
+                    "on-secondary-fixed-variant": "#005046",
+                    "inverse-primary": "#c5c0ff",
+                    "secondary-fixed": "#82f6e1",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed-dim": "#bfc6dd",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed": "#130067",
+                    "surface-container-low": "#f3f3ff",
+                    "on-background": "#1b2233"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "button-height": "52px",
+                    "gutter-card": "16px",
+                    "target-min": "48px",
+                    "margin-side": "16px",
+                    "unit": "8px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Sora"],
+                    "body-lg": ["Figtree"],
+                    "caption": ["Figtree"],
+                    "headline-lg": ["Sora"],
+                    "body-md-bold": ["Figtree"],
+                    "body-md": ["Figtree"],
+                    "headline-sm": ["Sora"],
+                    "label-caps": ["Figtree"]
+            },
+            "fontSize": {
+                    "headline-md": ["22px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "27px", "fontWeight": "400"}],
+                    "caption": ["13px", {"lineHeight": "19.5px", "fontWeight": "400"}],
+                    "headline-lg": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                    "body-md-bold": ["16px", {"lineHeight": "24px", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-sm": ["18px", {"lineHeight": "24px", "fontWeight": "500"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined[data-weight="fill"] {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>body{padding-bottom:76px!important}</style></head>
+<body class="bg-[#fafafc] text-[#1b2233] antialiased min-h-screen pb-[64px] pt-[48px]">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-side h-target-min bg-surface border-b border-outline-variant">
+<h1 class="font-headline-md text-headline-md font-bold text-[#1b2233]">Rede</h1>
+</header>
+<main class="px-margin-side py-4 max-w-[600px] mx-auto">
+<!-- Search Field -->
+<div class="mb-6">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="w-full h-button-height pl-12 pr-4 rounded-[10px] border border-outline-variant bg-surface-container-lowest focus:border-primary focus:ring-1 focus:ring-primary font-body-md text-body-md placeholder:text-outline transition-colors" placeholder="Buscar pessoas por nome ou telefone" type="text"/>
+</div>
+</div>
+<!-- Solicitações -->
+<section class="mb-8">
+<h2 class="font-headline-sm text-headline-sm text-[#1b2233] mb-4">Solicitações (1)</h2>
+<div class="flex items-center justify-between py-3">
+<div class="flex items-center gap-3">
+<img alt="Vânia Lopes" class="w-12 h-12 rounded-full object-cover border border-outline-variant" data-alt="Portrait of a friendly middle-aged woman with curly hair smiling warmly, set against a bright, modern light-mode background. The lighting is soft and flattering, creating a trustworthy and approachable mood suitable for a community app profile picture. The color palette is natural with warm skin tones and neutral background tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAUSo_cC_b4-9HvchizJjgQlv4zpIBN5iWR6sMZpr8J3FOrb3vDoyaUQ7CYX5hsVBNlKf-Rjhj5lUccG8X4D9c4EGr7U940iWcteZQmvjBEKwgXjwzMJqkTNExkMJNQIZAQpAp0GYblXlI725zspqg4Jjs7Eqcz9ZwWhmrV2CAzsygWI-mg195POgmZCbKLnlILvDp0A-xK7K8cGQuYm8ckaE1ujSgpyG61cPeiKC0Emn5dU99G2A6Fy6QtAJj5sFf9_nFqwFBcpA"/>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-[#1b2233] leading-tight">Vânia Lopes</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-[14px]">Boa Viagem, Recife</p>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="h-10 px-4 rounded-[10px] bg-primary text-on-primary font-body-md-bold text-[14px] transition-colors hover:bg-primary-container">Aceitar</button>
+<button class="h-10 px-4 rounded-[10px] border border-outline-variant text-on-surface-variant font-body-md-bold text-[14px] transition-colors hover:bg-surface-container-highest">Recusar</button>
+</div>
+</div>
+</section>
+<!-- Suas conexões -->
+<section>
+<h2 class="font-headline-sm text-headline-sm text-[#1b2233] mb-2">Suas conexões (86)</h2>
+<div class="divide-y divide-outline-variant">
+<!-- Connection 1 (Special Row) -->
+<div class="flex items-center justify-between h-[64px] py-2">
+<div class="flex items-center gap-3">
+<img alt="Ricardo Santos" class="w-12 h-12 rounded-full object-cover border border-outline-variant" data-alt="Portrait of a young man with short dark hair and a confident, professional smile, set against a clean, light-mode background. The lighting is bright and even, conveying a dependable and competent mood for a service provider profile. The colors are natural and inviting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWP4lMzAJlx1g4l1vy9sGUzI1w6Q8n7XlIGaglKd27_uJqnj79GYGiZY7wrGo21ZHvHRKuAkWu0hvvzu3x1sZOpuiRJ6y3HpolZJUi4_cY_lwMmy12tkGOhZVQ9FdIzFh90fM2qCtw4LPHD8W7FRlc1H11Opv9mV0SHjWaCWagw0MWKhDQDmUHtahzZnRJFs_9cqmDWtIYA9_7WkUyx1tnGTxGDb3RwrGzfbJzkgNrtd1ht2Xs5t6LZuXpXqa-0lscJvyzfGXvAF8"/>
+<div>
+<div class="flex items-center gap-2">
+<h3 class="font-headline-md text-[16px] leading-tight text-[#1b2233]">Ricardo Santos</h3>
+<span class="bg-[#EFEDFB] text-primary font-label-caps text-[10px] px-2 py-0.5 rounded-full">Prestador · Diarista</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant text-[14px]">Vila Mariana</p>
+</div>
+</div>
+</div>
+<!-- Connection 2 -->
+<div class="flex items-center justify-between h-[64px] py-2">
+<div class="flex items-center gap-3">
+<img alt="Marina Silva" class="w-12 h-12 rounded-full object-cover border border-outline-variant" data-alt="Portrait of a cheerful young woman with glasses and long brown hair, smiling naturally against a bright white background. The image has a warm, communal vibe consistent with a friendly neighborhood app. The lighting is soft, emphasizing a trustworthy and approachable personality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAk8ZayzTCS7b807oAHUAQAci2EPl-jlTQ5xiYXBIvE0mvE9M2lh0qJdMCH0oW3znW56PFpexItUAv1p79s8ZFEUBYmyr495YXkan_DrRUXv1DhG_vWiIL0OdUeYceWG3eERWrGE7NuecDezQT6F9s-0S866G0VdtP8h8Q-VmgYZ-fgtsv5hPM3ElOSFynZkDTzrmORyIAlO_BpMC79NtEH--OdqKUEN8KJyZOgHoJnd_iIbSTF9iS1LQ3pZ72dRYZCqDqgMhetO64"/>
+<div>
+<h3 class="font-headline-md text-[16px] leading-tight text-[#1b2233]">Marina Silva</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-[14px]">Moema</p>
+</div>
+</div>
+</div>
+<!-- Connection 3 -->
+<div class="flex items-center justify-between h-[64px] py-2">
+<div class="flex items-center gap-3">
+<img alt="João Mendes" class="w-12 h-12 rounded-full object-cover border border-outline-variant" data-alt="Portrait of an older gentleman with gray hair and a kind, welcoming expression, set against a minimalist light-mode backdrop. The high-key lighting enhances the feeling of trust and community experience. The overall tone is warm, respectful, and reliable." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_9GlqY2TmzR_n80f651XIP-teJLAAXN0OxeaaP0h_KybyNdAD5toLpGNuRqDkZ067ZRTGA-QC_Pux0SGTEHQMGcumLoAwHOR8zFKdUOmTNhHjpYVpgPYHJupZu_iO8qySdgA1i6_Ni9p3D60EbuYRcjLXGRaop0wVkq0_FMjGGE2G8zjz19Epu-QdT0tBsXrpAKIY_UM_S7G53pYwnaj7KxBHSLNtTZBWDThDz3H7PQZx1sx_xRukfPtaFdzwDr0ZGXuzRbMGSxY"/>
+<div>
+<h3 class="font-headline-md text-[16px] leading-tight text-[#1b2233]">João Mendes</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-[14px]">Pinheiros</p>
+</div>
+</div>
+</div>
+<!-- Connection 4 -->
+<div class="flex items-center justify-between h-[64px] py-2">
+<div class="flex items-center gap-3">
+<img alt="Carla Dias" class="w-12 h-12 rounded-full object-cover border border-outline-variant" data-alt="Portrait of an energetic woman in her thirties with short hair, smiling brightly against a clean, light background. The lighting is crisp and modern, fitting a high-quality community marketplace interface. The mood is approachable and friendly." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5j8XbH85HCkCQDXKKugSwBPl9t182lMq5UP4Cu-pUX8yMVtqEb_sYgQSCnVPS_6P4EPrQDWYiCtYHHJ-j9UUKf3w_0MC3VUjQ3Fb5A3Ti-31KXjAaEvn0a3CgDKt7X-3igLvXTQ8M6dUmVPGQBRMChRA5_vv5f1wrvHwJwupL8Iv4Lg3pD_IXZ8394fdtHWdkjFYqRuJnsX82iAjjt0d9lLZk3fIq-oc1rChebCEQVonlob4EeQIzF0H5hKkAYZXjRirlvx4JRM8"/>
+<div>
+<h3 class="font-headline-md text-[16px] leading-tight text-[#1b2233]">Carla Dias</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-[14px]">Itaim Bibi</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+
+<nav id="bico-tabbar" style="position:fixed;bottom:0;left:0;right:0;z-index:9000;display:flex;justify-content:space-around;align-items:center;height:64px;background:#FAFAFC;border-top:1px solid #E6E6EF;padding-bottom:env(safe-area-inset-bottom);"><a href="feed.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5E6170;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;">home</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Início</span></a><a href="buscar.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5E6170;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;">search</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Buscar</span></a><a href="rede.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5B4FD6;font-weight:600;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;font-variation-settings:'FILL' 1;">group</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Rede</span></a><a href="sino.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5E6170;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;">notifications</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Sino</span></a><a href="meu-perfil.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5E6170;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;">person</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Perfil</span></a></nav>
+<div id="proto-fab" onclick="document.getElementById('proto-menu').style.display='flex'"
+ style="position:fixed;top:10px;right:10px;z-index:9999;width:34px;height:34px;border-radius:50%;
+ background:#1B2233cc;color:#fff;display:flex;align-items:center;justify-content:center;
+ font-size:16px;cursor:pointer;user-select:none;">&#9776;</div>
+<div id="proto-menu" style="display:none;position:fixed;inset:0;z-index:10000;background:#1B2233ee;
+ color:#fff;flex-direction:column;padding:24px;overflow:auto;font-family:Figtree,sans-serif;">
+ <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+  <strong style="font-family:Sora,sans-serif;font-size:18px;">Protótipo BICO — telas</strong>
+  <span onclick="document.getElementById('proto-menu').style.display='none'"
+   style="cursor:pointer;font-size:26px;line-height:1;">&times;</span></div>
+ <a href="boas-vindas.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Boas-vindas</a><a href="cadastro.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Cadastro</a><a href="setup-perfil.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Setup 1/2</a><a href="setup-prestador.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Setup 2/2</a><a href="feed.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Início (feed)</a><a href="publicar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Publicar trabalho</a><a href="buscar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Buscar</a><a href="resultados.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Resultados</a><a href="resultados-vazio.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Resultados sem rede</a><a href="perfil-prof.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Perfil do prestador</a><a href="confirmar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Confirmar contratação</a><a href="indicar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Criar indicação</a><a href="rede.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Rede</a><a href="rede-vazia.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Rede vazia</a><a href="buscar-pessoas.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Buscar pessoas</a><a href="perfil-ana.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Perfil de pessoa</a><a href="sino.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Notificações</a><a href="meu-perfil.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Meu perfil</a><a href="minhas-indicacoes.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Minhas indicações</a>
+ <p style="opacity:.6;font-size:12px;margin-top:16px;">Toques em WhatsApp, Ligar, Aceitar etc. mostram
+ uma simulação. Use a barra inferior e os cards para navegar.</p>
+</div>
+<div id="proto-toast" style="display:none;position:fixed;bottom:84px;left:50%;transform:translateX(-50%);
+ z-index:11000;background:#1B2233;color:#fff;padding:10px 18px;border-radius:10px;
+ font-family:Figtree,sans-serif;font-size:14px;max-width:88%;text-align:center;"></div>
+
+<script>
+function go(p){location.href=p;}
+function toast(m){var t=document.getElementById('proto-toast');t.textContent=m;
+ t.style.display='block';clearTimeout(window.__tt);window.__tt=setTimeout(()=>t.style.display='none',2200);}
+function bindText(txt, fn, opts){
+  opts=opts||{};var sel=opts.sel||'button, a, [role=button]';
+  var els=[...document.querySelectorAll(sel)].filter(e=>!e.closest('#proto-menu')&&!e.closest('#bico-tabbar'));
+  var hit=els.filter(e=>e.textContent.replace(/\s+/g,' ').trim().toLowerCase().includes(txt.toLowerCase()));
+  if(!hit.length && opts.any){
+    hit=[...document.querySelectorAll('h1,h2,h3,h4,p,span,div')]
+      .filter(e=>!e.closest('#proto-menu')&&e.children.length<=3&&
+        e.textContent.replace(/\s+/g,' ').trim().toLowerCase().includes(txt.toLowerCase()));
+    hit=hit.slice(0,1).map(e=>opts.card?(e.closest('.rounded-xl,.rounded-2xl,.rounded-lg,[class*=rounded]')||e):e);
+  }
+  hit.slice(0, opts.all?99:1).forEach(e=>{e.style.cursor='pointer';
+    e.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();fn();},true);});
+}
+function bindIcon(name, fn){
+  [...document.querySelectorAll('.material-symbols-outlined')]
+   .filter(e=>e.textContent.trim()===name&&!e.closest('#bico-tabbar')&&!e.closest('#proto-menu'))
+   .forEach(e=>{var t=e.closest('button,a')||e;t.style.cursor='pointer';
+     t.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();fn();},true);});
+}
+document.addEventListener('DOMContentLoaded',function(){
+  bindIcon('arrow_back',()=>history.length>1?history.back():go('feed.html'));
+  bindIcon('close',()=>history.length>1?history.back():go('feed.html'));
+  bindText("Aceitar",function(){toast('Conexão aceita! (simulado)')},{});
+  bindText("Recusar",function(){toast('Solicitação recusada (simulado)')},{});
+  bindText("Buscar pessoas",function(){go('buscar-pessoas.html')},{"sel": "input,div", "any": 1});
+  bindText("Ricardo Santos",function(){go('perfil-prof.html')},{"any": 1, "card": 1});
+  bindText("Marina Silva",function(){go('perfil-ana.html')},{"any": 1, "card": 1});
+  bindText("Jo\u00e3o Mendes",function(){go('perfil-ana.html')},{"any": 1, "card": 1});
+  bindText("Carla Dias",function(){go('perfil-ana.html')},{"any": 1, "card": 1});
+});
+</script>
+</body></html>

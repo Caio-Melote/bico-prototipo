@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>BICO - Buscar</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&amp;family=Figtree:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed": "#e3dfff",
+                        "inverse-primary": "#c5c0ff",
+                        "surface": "#faf8ff",
+                        "on-secondary-fixed": "#00201b",
+                        "tertiary-container": "#5d6478",
+                        "surface-container-highest": "#dfe1f3",
+                        "on-primary-container": "#e2deff",
+                        "on-error": "#ffffff",
+                        "surface-tint": "#5549d0",
+                        "secondary-fixed-dim": "#64dac5",
+                        "on-error-container": "#93000a",
+                        "on-secondary-container": "#006f62",
+                        "outline": "#787585",
+                        "error": "#ba1a1a",
+                        "background": "#faf8ff",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-high": "#e5e7f9",
+                        "surface-container-low": "#f3f3ff",
+                        "primary": "#4233bd",
+                        "surface-bright": "#faf8ff",
+                        "on-secondary": "#ffffff",
+                        "secondary-container": "#7ff3de",
+                        "error-container": "#ffdad6",
+                        "secondary": "#006b5e",
+                        "primary-fixed-dim": "#c5c0ff",
+                        "on-tertiary-fixed": "#141b2c",
+                        "tertiary-fixed": "#dbe2f9",
+                        "inverse-surface": "#2d303d",
+                        "on-tertiary-container": "#dbe1f9",
+                        "on-primary-fixed-variant": "#3d2cb8",
+                        "on-surface": "#181b28",
+                        "on-secondary-fixed-variant": "#005046",
+                        "tertiary-fixed-dim": "#bfc6dd",
+                        "surface-dim": "#d7d9eb",
+                        "secondary-fixed": "#82f6e1",
+                        "on-primary-fixed": "#130067",
+                        "inverse-on-surface": "#eff0ff",
+                        "surface-variant": "#dfe1f3",
+                        "primary-container": "#5b4fd6",
+                        "outline-variant": "#c8c4d6",
+                        "on-surface-variant": "#474554",
+                        "on-background": "#181b28",
+                        "tertiary": "#454c5f",
+                        "surface-container": "#ebedff",
+                        "on-tertiary-fixed-variant": "#404659",
+                        "on-primary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-side": "16px",
+                        "unit": "8px",
+                        "target-min": "48px",
+                        "button-height": "52px",
+                        "gutter-card": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Sora"],
+                        "body-lg": ["Figtree"],
+                        "headline-md": ["Sora"],
+                        "headline-lg": ["Sora"],
+                        "caption": ["Figtree"],
+                        "body-md-bold": ["Figtree"],
+                        "label-caps": ["Figtree"],
+                        "body-md": ["Figtree"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "27px", "fontWeight": "400" }],
+                        "headline-md": ["22px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-lg": ["28px", { "lineHeight": "36px", "fontWeight": "600" }],
+                        "caption": ["13px", { "lineHeight": "19.5px", "fontWeight": "400" }],
+                        "body-md-bold": ["16px", { "lineHeight": "24px", "fontWeight": "500" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Figtree', sans-serif; }
+        h1, h2, h3, h4, h5, h6, .font-headline-sm, .font-headline-md, .font-headline-lg { font-family: 'Sora', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>body{padding-bottom:76px!important}</style></head>
+<body class="bg-background text-on-background min-h-screen pb-[64px]">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-dim w-full top-0 flex justify-between items-center px-margin-side h-target-min border-b border-outline-variant dark:border-outline sticky z-40">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center">
+<span class="font-headline-sm text-[16px] font-bold text-on-primary">B</span>
+</div>
+<h1 class="font-headline-sm text-headline-sm text-on-surface font-semibold tracking-tight">Buscar</h1>
+</div>
+<button class="flex items-center justify-center w-10 h-10 hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors rounded-full press:scale-95 duration-100 text-on-surface-variant dark:text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="tune">tune</span>
+</button>
+</header>
+<main class="w-full max-w-3xl mx-auto px-margin-side pt-4 pb-8">
+<!-- Search Bar -->
+<div class="relative w-full h-target-min flex items-center border border-outline-variant bg-surface-container-lowest rounded-lg px-4 focus-within:border-primary-container focus-within:border-2 transition-all mb-4 shadow-sm">
+<span class="material-symbols-outlined text-outline mr-3" data-icon="search">search</span>
+<input class="w-full h-full bg-transparent border-none outline-none font-body-md text-body-md text-on-surface placeholder-outline" placeholder="O que você precisa?" type="text" value="Eletricista"/>
+<button class="flex items-center justify-center w-8 h-8 rounded-full hover:bg-surface-container-low text-outline">
+<span class="material-symbols-outlined text-[20px]" data-icon="close">close</span>
+</button>
+</div>
+<!-- Filter Chips -->
+<div class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide mb-4 -mx-margin-side px-margin-side">
+<button class="flex items-center whitespace-nowrap h-8 px-3 rounded-full border border-outline-variant bg-surface-container-lowest text-outline font-caption text-caption opacity-50 cursor-not-allowed">
+                Minha rede (0)
+            </button>
+<button class="flex items-center whitespace-nowrap h-8 px-3 rounded-full border border-primary-container bg-surface-container-low text-primary-container font-caption text-caption font-medium">
+                Vila Mariana
+                <span class="material-symbols-outlined text-[16px] ml-1" data-icon="close">close</span>
+</button>
+</div>
+<!-- Zero Connections Banner -->
+<div class="bg-surface-container-low border border-primary-container/20 rounded-[12px] p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mb-6 shadow-sm relative">
+<button class="absolute top-2 right-2 text-outline hover:bg-surface-container-high rounded-full w-8 h-8 flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="close">close</span>
+</button>
+<div class="flex gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container/10 flex items-center justify-center text-primary-container shrink-0 mt-1 sm:mt-0">
+<span class="material-symbols-outlined" data-icon="group_add">group_add</span>
+</div>
+<div>
+<h3 class="font-body-md-bold text-body-md-bold text-on-surface mb-1 pr-6">Sua rede está vazia</h3>
+<p class="font-caption text-caption text-on-surface-variant">Conecte-se com amigos para ver quem eles indicam e contratar com mais confiança.</p>
+</div>
+</div>
+<button class="h-10 px-4 rounded-lg border border-primary-container text-primary-container font-body-md-bold text-body-md-bold hover:bg-primary-container/5 transition-colors whitespace-nowrap w-full sm:w-auto">
+                Buscar pessoas
+            </button>
+</div>
+<!-- Results Count -->
+<p class="font-caption text-caption text-tertiary-container mb-4">8 profissionais</p>
+<!-- Professional Cards List -->
+<div class="flex flex-col gap-4">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-[12px] p-4 flex items-center gap-4 cursor-pointer hover:border-primary-container/50 transition-colors shadow-sm">
+<img alt="João Pereira" class="w-[56px] h-[56px] rounded-full object-cover shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEiod78YF1XzzCuUDTlSXP9H5ORJvTYWQI_imJfPg8J59_M9e5BuHBAKovWp1h8EToiQ4xkyCXnz4MKI_BNp29znWmYP_wuL5oET0_Lf1iLjoQ4omakrAZZlunDFfh_tIJlLANbDI7C_PI-qMxGs09MJLpfKdyI4YQhM5zq7g-VbgHoMHQG74Pc6pLZ_tc2LEKx-6g_iNId1feRfW90H27tpmRm-pcRMlMOF3hPav-rRucNMhBT-tNLjX9RHmmIBYMw6L1X4GRk5c"/>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start gap-2">
+<div class="truncate">
+<h3 class="font-headline-sm text-[16px] text-[#1B2233] leading-tight mb-0.5 truncate">João Pereira</h3>
+<p class="font-caption text-[13px] text-on-surface-variant truncate mb-1">Eletricista · Vila Mariana, 1,2 km</p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-[#FFB020]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-body-md-bold text-[13px] text-on-surface">4,8</span>
+<span class="font-caption text-[13px] text-tertiary-container">(23 avaliações)</span>
+</div>
+</div>
+<div class="text-right shrink-0">
+<p class="font-caption text-[11px] text-on-surface-variant">a partir de</p>
+<p class="font-body-md-bold text-[14px] text-on-surface">R$ 120</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-[12px] p-4 flex items-center gap-4 cursor-pointer hover:border-primary-container/50 transition-colors shadow-sm">
+<img alt="Marcos Silva" class="w-[56px] h-[56px] rounded-full object-cover shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhY-uROAkajLJzE9HEwRrRIyetbrGXMPG-hPakhVc-7RXfzkGDpBqAaK6nfpecb03A__Ak5VPvkioInrGimTuupj85nxnVug5AeZcJ0ZD2lNzJs90mSKX4w2xBvf-DNX1R-Z4DMxjQGDydTRy1qPbj8JWGghxqJf3jIiDZ796WSA0t5qH46EfeB8qgm75TUXJdiu5sWTba8FTaNyLEDvUV9D5DvqQEcuKje2Y60Vt7zfo3eK0acSj7OjNxLX-wmMPjCzo53Mg8pHU"/>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start gap-2">
+<div class="truncate">
+<h3 class="font-headline-sm text-[16px] text-[#1B2233] leading-tight mb-0.5 truncate">Marcos Silva</h3>
+<p class="font-caption text-[13px] text-on-surface-variant truncate mb-1">Eletricista · Paraíso, 2,5 km</p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-[#FFB020]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-body-md-bold text-[13px] text-on-surface">4,9</span>
+<span class="font-caption text-[13px] text-tertiary-container">(41 avaliações)</span>
+</div>
+</div>
+<div class="text-right shrink-0">
+<p class="font-caption text-[11px] text-on-surface-variant">a partir de</p>
+<p class="font-body-md-bold text-[14px] text-on-surface">R$ 150</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-[12px] p-4 flex items-center gap-4 cursor-pointer hover:border-primary-container/50 transition-colors shadow-sm">
+<img alt="Ana Paula" class="w-[56px] h-[56px] rounded-full object-cover shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5pkaa9_ETaQUhIBLTIejCz2kcKwwMqD5Z5PampW3Y1KRm5pBuk_RGWH56_Kz1IOI18MAXBtjY1KToIIXIyURLAwGnqvsBzppa5BdfjQ7TwY0oa5Y-ckDF7ygYTGg-oAgtC7v2zrhvLBpgiD8uoZxCOVd_axWIvGX-ne7q0u9tY6fa8xB7VGWwHokKK0FybFEA-_P8OXS2j_Qh1py5vL3kyUx56B_peKi4N6DorsxwOqSuQtkAG9ezh0vL1AIz-mJvOE2eB61nmbo"/>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start gap-2">
+<div class="truncate">
+<h3 class="font-headline-sm text-[16px] text-[#1B2233] leading-tight mb-0.5 truncate">Ana Paula</h3>
+<p class="font-caption text-[13px] text-on-surface-variant truncate mb-1">Eletricista Predial · Moema, 3,1 km</p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-[#FFB020]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-body-md-bold text-[13px] text-on-surface">4,6</span>
+<span class="font-caption text-[13px] text-tertiary-container">(12 avaliações)</span>
+</div>
+</div>
+<div class="text-right shrink-0">
+<p class="font-caption text-[11px] text-on-surface-variant">a partir de</p>
+<p class="font-body-md-bold text-[14px] text-on-surface">R$ 100</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+
+<script>
+        // Simple banner dismissal logic
+        document.addEventListener('DOMContentLoaded', () => {
+            const bannerCloseBtn = document.querySelector('.bg-surface-container-low > button.absolute');
+            if(bannerCloseBtn) {
+                bannerCloseBtn.addEventListener('click', function() {
+                    this.closest('.bg-surface-container-low').style.display = 'none';
+                });
+            }
+        });
+    </script>
+<nav id="bico-tabbar" style="position:fixed;bottom:0;left:0;right:0;z-index:9000;display:flex;justify-content:space-around;align-items:center;height:64px;background:#FAFAFC;border-top:1px solid #E6E6EF;padding-bottom:env(safe-area-inset-bottom);"><a href="feed.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5E6170;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;">home</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Início</span></a><a href="buscar.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5B4FD6;font-weight:600;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;font-variation-settings:'FILL' 1;">search</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Buscar</span></a><a href="rede.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5E6170;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;">group</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Rede</span></a><a href="sino.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5E6170;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;">notifications</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Sino</span></a><a href="meu-perfil.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5E6170;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;">person</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Perfil</span></a></nav>
+<div id="proto-fab" onclick="document.getElementById('proto-menu').style.display='flex'"
+ style="position:fixed;top:10px;right:10px;z-index:9999;width:34px;height:34px;border-radius:50%;
+ background:#1B2233cc;color:#fff;display:flex;align-items:center;justify-content:center;
+ font-size:16px;cursor:pointer;user-select:none;">&#9776;</div>
+<div id="proto-menu" style="display:none;position:fixed;inset:0;z-index:10000;background:#1B2233ee;
+ color:#fff;flex-direction:column;padding:24px;overflow:auto;font-family:Figtree,sans-serif;">
+ <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+  <strong style="font-family:Sora,sans-serif;font-size:18px;">Protótipo BICO — telas</strong>
+  <span onclick="document.getElementById('proto-menu').style.display='none'"
+   style="cursor:pointer;font-size:26px;line-height:1;">&times;</span></div>
+ <a href="boas-vindas.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Boas-vindas</a><a href="cadastro.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Cadastro</a><a href="setup-perfil.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Setup 1/2</a><a href="setup-prestador.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Setup 2/2</a><a href="feed.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Início (feed)</a><a href="publicar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Publicar trabalho</a><a href="buscar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Buscar</a><a href="resultados.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Resultados</a><a href="resultados-vazio.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Resultados sem rede</a><a href="perfil-prof.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Perfil do prestador</a><a href="confirmar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Confirmar contratação</a><a href="indicar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Criar indicação</a><a href="rede.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Rede</a><a href="rede-vazia.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Rede vazia</a><a href="buscar-pessoas.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Buscar pessoas</a><a href="perfil-ana.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Perfil de pessoa</a><a href="sino.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Notificações</a><a href="meu-perfil.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Meu perfil</a><a href="minhas-indicacoes.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Minhas indicações</a>
+ <p style="opacity:.6;font-size:12px;margin-top:16px;">Toques em WhatsApp, Ligar, Aceitar etc. mostram
+ uma simulação. Use a barra inferior e os cards para navegar.</p>
+</div>
+<div id="proto-toast" style="display:none;position:fixed;bottom:84px;left:50%;transform:translateX(-50%);
+ z-index:11000;background:#1B2233;color:#fff;padding:10px 18px;border-radius:10px;
+ font-family:Figtree,sans-serif;font-size:14px;max-width:88%;text-align:center;"></div>
+
+<script>
+function go(p){location.href=p;}
+function toast(m){var t=document.getElementById('proto-toast');t.textContent=m;
+ t.style.display='block';clearTimeout(window.__tt);window.__tt=setTimeout(()=>t.style.display='none',2200);}
+function bindText(txt, fn, opts){
+  opts=opts||{};var sel=opts.sel||'button, a, [role=button]';
+  var els=[...document.querySelectorAll(sel)].filter(e=>!e.closest('#proto-menu')&&!e.closest('#bico-tabbar'));
+  var hit=els.filter(e=>e.textContent.replace(/\s+/g,' ').trim().toLowerCase().includes(txt.toLowerCase()));
+  if(!hit.length && opts.any){
+    hit=[...document.querySelectorAll('h1,h2,h3,h4,p,span,div')]
+      .filter(e=>!e.closest('#proto-menu')&&e.children.length<=3&&
+        e.textContent.replace(/\s+/g,' ').trim().toLowerCase().includes(txt.toLowerCase()));
+    hit=hit.slice(0,1).map(e=>opts.card?(e.closest('.rounded-xl,.rounded-2xl,.rounded-lg,[class*=rounded]')||e):e);
+  }
+  hit.slice(0, opts.all?99:1).forEach(e=>{e.style.cursor='pointer';
+    e.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();fn();},true);});
+}
+function bindIcon(name, fn){
+  [...document.querySelectorAll('.material-symbols-outlined')]
+   .filter(e=>e.textContent.trim()===name&&!e.closest('#bico-tabbar')&&!e.closest('#proto-menu'))
+   .forEach(e=>{var t=e.closest('button,a')||e;t.style.cursor='pointer';
+     t.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();fn();},true);});
+}
+document.addEventListener('DOMContentLoaded',function(){
+  bindIcon('arrow_back',()=>history.length>1?history.back():go('feed.html'));
+  bindIcon('close',()=>history.length>1?history.back():go('feed.html'));
+  bindText("Buscar pessoas",function(){go('buscar-pessoas.html')},{});
+  bindText("Jo\u00e3o Pereira",function(){go('perfil-prof.html')},{"any": 1, "card": 1});
+});
+</script>
+</body></html>

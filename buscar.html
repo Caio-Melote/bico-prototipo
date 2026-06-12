@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>BICO - Buscar</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800;900&amp;family=Figtree:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-error": "#ffffff",
+                      "secondary-container": "#7ff3de",
+                      "on-tertiary-container": "#dbe1f9",
+                      "inverse-primary": "#c5c0ff",
+                      "tertiary-fixed": "#dbe2f9",
+                      "primary-fixed-dim": "#c5c0ff",
+                      "surface-variant": "#dfe1f3",
+                      "on-tertiary-fixed": "#141b2c",
+                      "on-secondary-fixed": "#00201b",
+                      "surface": "#fafafc",
+                      "on-background": "#181b28",
+                      "inverse-on-surface": "#eff0ff",
+                      "surface-container-highest": "#dfe1f3",
+                      "on-tertiary-fixed-variant": "#404659",
+                      "surface-container-high": "#e5e7f9",
+                      "tertiary-container": "#5d6478",
+                      "surface-dim": "#d7d9eb",
+                      "tertiary-fixed-dim": "#bfc6dd",
+                      "primary": "#4233bd",
+                      "on-primary-fixed-variant": "#3d2cb8",
+                      "surface-container-lowest": "#ffffff",
+                      "on-tertiary": "#ffffff",
+                      "tertiary": "#454c5f",
+                      "error": "#ba1a1a",
+                      "on-surface-variant": "#474554",
+                      "on-primary-container": "#e2deff",
+                      "background": "#fafafc",
+                      "primary-container": "#5b4fd6",
+                      "on-surface": "#181b28",
+                      "surface-container-low": "#f3f3ff",
+                      "on-secondary-container": "#006f62",
+                      "on-error-container": "#93000a",
+                      "outline-variant": "#c8c4d6",
+                      "secondary-fixed-dim": "#64dac5",
+                      "primary-fixed": "#e3dfff",
+                      "secondary-fixed": "#82f6e1",
+                      "on-primary": "#ffffff",
+                      "surface-bright": "#fafafc",
+                      "outline": "#787585",
+                      "on-secondary": "#ffffff",
+                      "on-primary-fixed": "#130067",
+                      "surface-tint": "#5549d0",
+                      "surface-container": "#ebedff",
+                      "on-secondary-fixed-variant": "#005046",
+                      "error-container": "#ffdad6",
+                      "secondary": "#006b5e",
+                      "inverse-surface": "#2d303d"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "target-min": "48px",
+                      "unit": "8px",
+                      "gutter-card": "16px",
+                      "margin-side": "16px",
+                      "button-height": "52px"
+              },
+              "fontFamily": {
+                      "headline-sm": ["Sora"],
+                      "caption": ["Figtree"],
+                      "body-md-bold": ["Figtree"],
+                      "label-caps": ["Figtree"],
+                      "headline-md": ["Sora"],
+                      "body-lg": ["Figtree"],
+                      "headline-lg": ["Sora"],
+                      "body-md": ["Figtree"]
+              },
+              "fontSize": {
+                      "headline-sm": ["18px", {"lineHeight": "24px", "fontWeight": "500"}],
+                      "caption": ["13px", {"lineHeight": "19.5px", "fontWeight": "400"}],
+                      "body-md-bold": ["16px", {"lineHeight": "24px", "fontWeight": "500"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                      "headline-md": ["22px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "27px", "fontWeight": "400"}],
+                      "headline-lg": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+              }
+            },
+          }
+        }
+    </script>
+<style>
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>body{padding-bottom:76px!important}</style></head>
+<body class="bg-surface text-on-surface font-body-md text-body-md min-h-screen flex flex-col antialiased">
+<!-- TopAppBar -->
+<header class="bg-surface w-full top-0 border-b border-outline-variant flex justify-between items-center px-margin-side h-[64px] w-full sticky z-40">
+<h1 class="font-headline-lg text-headline-lg font-black text-[#1B2233] tracking-tight">Buscar</h1>
+</header>
+<!-- Main Content -->
+<main class="flex-grow pb-[80px] px-margin-side pt-4 flex flex-col gap-6">
+<!-- Search Section -->
+<section class="flex flex-col gap-4">
+<div class="relative w-full h-button-height">
+<span class="material-symbols-outlined absolute left-4 top-1/2 transform -translate-y-1/2 text-outline">search</span>
+<input class="w-full h-full pl-12 pr-4 border border-outline-variant rounded-xl bg-surface-container-lowest focus:border-primary-container focus:ring-0 focus:outline-none transition-colors text-on-surface placeholder-on-surface-variant font-body-md" placeholder="Que serviço você precisa?" type="text"/>
+</div>
+<!-- Filters -->
+<div class="flex gap-2 overflow-x-auto hide-scrollbar py-1">
+<button class="flex-shrink-0 h-10 px-4 rounded-full bg-primary-container text-on-primary-container font-body-md-bold text-body-md-bold transition-colors">Minha rede</button>
+<button class="flex-shrink-0 h-10 px-4 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md hover:bg-surface-container-low transition-colors">Vila Mariana</button>
+<button class="flex-shrink-0 h-10 px-4 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md hover:bg-surface-container-low transition-colors">Categoria</button>
+<button class="flex-shrink-0 h-10 px-4 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md hover:bg-surface-container-low transition-colors">Preço</button>
+</div>
+</section>
+<!-- Categories Section -->
+<section class="flex flex-col gap-4">
+<h2 class="font-headline-sm text-headline-sm text-[#1B2233]">Categorias</h2>
+<div class="grid grid-cols-2 gap-4">
+<!-- Eletricista -->
+<button class="flex flex-col items-center justify-center p-4 bg-surface-container-lowest border border-outline-variant rounded-xl gap-2 hover:bg-surface-container-low transition-colors">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">bolt</span>
+</div>
+<span class="font-body-md-bold text-body-md-bold text-on-surface">Eletricista</span>
+</button>
+<!-- Pedreiro -->
+<button class="flex flex-col items-center justify-center p-4 bg-surface-container-lowest border border-outline-variant rounded-xl gap-2 hover:bg-surface-container-low transition-colors">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">construction</span>
+</div>
+<span class="font-body-md-bold text-body-md-bold text-on-surface">Pedreiro</span>
+</button>
+<!-- Diarista -->
+<button class="flex flex-col items-center justify-center p-4 bg-surface-container-lowest border border-outline-variant rounded-xl gap-2 hover:bg-surface-container-low transition-colors">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">cleaning_services</span>
+</div>
+<span class="font-body-md-bold text-body-md-bold text-on-surface">Diarista</span>
+</button>
+<!-- Pintor -->
+<button class="flex flex-col items-center justify-center p-4 bg-surface-container-lowest border border-outline-variant rounded-xl gap-2 hover:bg-surface-container-low transition-colors">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">format_paint</span>
+</div>
+<span class="font-body-md-bold text-body-md-bold text-on-surface">Pintor</span>
+</button>
+<!-- Encanador -->
+<button class="flex flex-col items-center justify-center p-4 bg-surface-container-lowest border border-outline-variant rounded-xl gap-2 hover:bg-surface-container-low transition-colors">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">plumbing</span>
+</div>
+<span class="font-body-md-bold text-body-md-bold text-on-surface">Encanador</span>
+</button>
+<!-- Editor de vídeo -->
+<button class="flex flex-col items-center justify-center p-4 bg-surface-container-lowest border border-outline-variant rounded-xl gap-2 hover:bg-surface-container-low transition-colors">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">movie_edit</span>
+</div>
+<span class="font-body-md-bold text-body-md-bold text-on-surface">Editor de vídeo</span>
+</button>
+</div>
+</section>
+<!-- Recommended Section -->
+<section class="flex flex-col gap-4">
+<h2 class="font-headline-sm text-headline-sm text-[#1B2233]">Indicados pela sua rede</h2>
+<div class="flex flex-col gap-4 pb-2">
+<!-- Card 1 -->
+<button class="w-full bg-surface-container-lowest border border-outline-variant rounded-xl p-gutter-card flex flex-col gap-3 hover:bg-surface-container-low transition-colors text-left relative">
+<div class="flex gap-4">
+<div class="w-[56px] h-[56px] rounded-full bg-surface-container-high flex-shrink-0 flex items-center justify-center overflow-hidden">
+<span class="material-symbols-outlined text-outline" style="font-size: 32px;">person</span>
+</div>
+<div class="flex-grow flex flex-col justify-center">
+<h3 class="font-headline-sm text-headline-sm text-[#1B2233]">João Pereira</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Eletricista · Vila Mariana</p>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-[16px] text-[#F59E0B]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-caption text-caption text-on-surface">4,8</span>
+<span class="font-caption text-caption text-on-surface-variant">(23 avaliações)</span>
+</div>
+</div>
+</div>
+<div class="flex justify-between items-center mt-2">
+<span class="font-body-md-bold text-body-md-bold text-[#1B2233]">a partir de R$ 120</span>
+<div class="inline-flex items-center gap-2 bg-[#E4F5F1] border border-[#2FAE9B] rounded-full px-3 py-1">
+<span class="font-caption text-caption font-medium text-[#14655A]">2 indicações</span>
+</div>
+</div>
+</button>
+<!-- Card 2 -->
+<button class="w-full bg-surface-container-lowest border border-outline-variant rounded-xl p-gutter-card flex flex-col gap-3 hover:bg-surface-container-low transition-colors text-left relative">
+<div class="flex gap-4">
+<div class="w-[56px] h-[56px] rounded-full bg-surface-container-high flex-shrink-0 flex items-center justify-center overflow-hidden">
+<span class="material-symbols-outlined text-outline" style="font-size: 32px;">person</span>
+</div>
+<div class="flex-grow flex flex-col justify-center">
+<h3 class="font-headline-sm text-headline-sm text-[#1B2233]">Ana Paula</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Diarista · Pinheiros</p>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-[16px] text-[#F59E0B]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-caption text-caption text-on-surface">5,0</span>
+<span class="font-caption text-caption text-on-surface-variant">(45 avaliações)</span>
+</div>
+</div>
+</div>
+<div class="flex justify-between items-center mt-2">
+<span class="font-body-md-bold text-body-md-bold text-[#1B2233]">a partir de R$ 180</span>
+<div class="inline-flex items-center gap-2 bg-[#E4F5F1] border border-[#2FAE9B] rounded-full px-3 py-1">
+<span class="font-caption text-caption font-medium text-[#14655A]">5 indicações</span>
+</div>
+</div>
+</button>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+
+<nav id="bico-tabbar" style="position:fixed;bottom:0;left:0;right:0;z-index:9000;display:flex;justify-content:space-around;align-items:center;height:64px;background:#FAFAFC;border-top:1px solid #E6E6EF;padding-bottom:env(safe-area-inset-bottom);"><a href="feed.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5E6170;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;">home</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Início</span></a><a href="buscar.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5B4FD6;font-weight:600;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;font-variation-settings:'FILL' 1;">search</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Buscar</span></a><a href="rede.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5E6170;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;">group</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Rede</span></a><a href="sino.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5E6170;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;">notifications</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Sino</span></a><a href="meu-perfil.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5E6170;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;">person</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Perfil</span></a></nav>
+<div id="proto-fab" onclick="document.getElementById('proto-menu').style.display='flex'"
+ style="position:fixed;top:10px;right:10px;z-index:9999;width:34px;height:34px;border-radius:50%;
+ background:#1B2233cc;color:#fff;display:flex;align-items:center;justify-content:center;
+ font-size:16px;cursor:pointer;user-select:none;">&#9776;</div>
+<div id="proto-menu" style="display:none;position:fixed;inset:0;z-index:10000;background:#1B2233ee;
+ color:#fff;flex-direction:column;padding:24px;overflow:auto;font-family:Figtree,sans-serif;">
+ <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+  <strong style="font-family:Sora,sans-serif;font-size:18px;">Protótipo BICO — telas</strong>
+  <span onclick="document.getElementById('proto-menu').style.display='none'"
+   style="cursor:pointer;font-size:26px;line-height:1;">&times;</span></div>
+ <a href="boas-vindas.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Boas-vindas</a><a href="cadastro.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Cadastro</a><a href="setup-perfil.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Setup 1/2</a><a href="setup-prestador.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Setup 2/2</a><a href="feed.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Início (feed)</a><a href="publicar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Publicar trabalho</a><a href="buscar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Buscar</a><a href="resultados.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Resultados</a><a href="resultados-vazio.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Resultados sem rede</a><a href="perfil-prof.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Perfil do prestador</a><a href="confirmar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Confirmar contratação</a><a href="indicar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Criar indicação</a><a href="rede.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Rede</a><a href="rede-vazia.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Rede vazia</a><a href="buscar-pessoas.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Buscar pessoas</a><a href="perfil-ana.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Perfil de pessoa</a><a href="sino.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Notificações</a><a href="meu-perfil.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Meu perfil</a><a href="minhas-indicacoes.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Minhas indicações</a>
+ <p style="opacity:.6;font-size:12px;margin-top:16px;">Toques em WhatsApp, Ligar, Aceitar etc. mostram
+ uma simulação. Use a barra inferior e os cards para navegar.</p>
+</div>
+<div id="proto-toast" style="display:none;position:fixed;bottom:84px;left:50%;transform:translateX(-50%);
+ z-index:11000;background:#1B2233;color:#fff;padding:10px 18px;border-radius:10px;
+ font-family:Figtree,sans-serif;font-size:14px;max-width:88%;text-align:center;"></div>
+
+<script>
+function go(p){location.href=p;}
+function toast(m){var t=document.getElementById('proto-toast');t.textContent=m;
+ t.style.display='block';clearTimeout(window.__tt);window.__tt=setTimeout(()=>t.style.display='none',2200);}
+function bindText(txt, fn, opts){
+  opts=opts||{};var sel=opts.sel||'button, a, [role=button]';
+  var els=[...document.querySelectorAll(sel)].filter(e=>!e.closest('#proto-menu')&&!e.closest('#bico-tabbar'));
+  var hit=els.filter(e=>e.textContent.replace(/\s+/g,' ').trim().toLowerCase().includes(txt.toLowerCase()));
+  if(!hit.length && opts.any){
+    hit=[...document.querySelectorAll('h1,h2,h3,h4,p,span,div')]
+      .filter(e=>!e.closest('#proto-menu')&&e.children.length<=3&&
+        e.textContent.replace(/\s+/g,' ').trim().toLowerCase().includes(txt.toLowerCase()));
+    hit=hit.slice(0,1).map(e=>opts.card?(e.closest('.rounded-xl,.rounded-2xl,.rounded-lg,[class*=rounded]')||e):e);
+  }
+  hit.slice(0, opts.all?99:1).forEach(e=>{e.style.cursor='pointer';
+    e.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();fn();},true);});
+}
+function bindIcon(name, fn){
+  [...document.querySelectorAll('.material-symbols-outlined')]
+   .filter(e=>e.textContent.trim()===name&&!e.closest('#bico-tabbar')&&!e.closest('#proto-menu'))
+   .forEach(e=>{var t=e.closest('button,a')||e;t.style.cursor='pointer';
+     t.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();fn();},true);});
+}
+document.addEventListener('DOMContentLoaded',function(){
+  bindIcon('arrow_back',()=>history.length>1?history.back():go('feed.html'));
+  bindIcon('close',()=>history.length>1?history.back():go('feed.html'));
+  bindText("Eletricista",function(){go('resultados.html')},{"any": 1, "card": 1});
+  bindText("Que servi\u00e7o",function(){go('resultados.html')},{"sel": "input,div", "any": 1});
+  bindText("Jo\u00e3o Pereira",function(){go('perfil-prof.html')},{"any": 1, "card": 1});
+  bindText("Pedreiro",function(){toast('Só Eletricista tem resultados no protótipo')},{"any": 1, "card": 1});
+  bindText("Diarista",function(){toast('Só Eletricista tem resultados no protótipo')},{"any": 1, "card": 1});
+});
+</script>
+</body></html>

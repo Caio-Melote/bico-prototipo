@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Configuração de Perfil - BICO</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&amp;family=Figtree:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-on-surface": "#eff0ff",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#dfe1f3",
+                        "primary-fixed": "#e3dfff",
+                        "on-secondary": "#ffffff",
+                        "surface-container": "#ebedff",
+                        "secondary-fixed-dim": "#64dac5",
+                        "surface-container-low": "#f3f3ff",
+                        "on-surface": "#181b28",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#bfc6dd",
+                        "on-primary-container": "#e2deff",
+                        "inverse-surface": "#2d303d",
+                        "on-primary-fixed": "#130067",
+                        "outline": "#787585",
+                        "on-tertiary": "#ffffff",
+                        "surface-dim": "#d7d9eb",
+                        "secondary-container": "#7ff3de",
+                        "outline-variant": "#c8c4d6",
+                        "surface-container-highest": "#dfe1f3",
+                        "on-primary-fixed-variant": "#3d2cb8",
+                        "surface-container-high": "#e5e7f9",
+                        "on-tertiary-container": "#dbe1f9",
+                        "primary-container": "#5b4fd6",
+                        "background": "#faf8ff",
+                        "on-tertiary-fixed": "#141b2c",
+                        "on-surface-variant": "#474554",
+                        "on-background": "#181b28",
+                        "surface": "#faf8ff",
+                        "surface-bright": "#faf8ff",
+                        "primary": "#4233bd",
+                        "primary-fixed-dim": "#c5c0ff",
+                        "inverse-primary": "#c5c0ff",
+                        "secondary-fixed": "#82f6e1",
+                        "on-secondary-container": "#006f62",
+                        "on-error-container": "#93000a",
+                        "surface-tint": "#5549d0",
+                        "secondary": "#006b5e",
+                        "on-primary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "tertiary": "#454c5f",
+                        "on-secondary-fixed-variant": "#005046",
+                        "tertiary-container": "#5d6478",
+                        "on-tertiary-fixed-variant": "#404659",
+                        "tertiary-fixed": "#dbe2f9",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#00201b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "target-min": "48px",
+                        "margin-side": "16px",
+                        "gutter-card": "16px",
+                        "unit": "8px",
+                        "button-height": "52px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Figtree"],
+                        "caption": ["Figtree"],
+                        "headline-lg": ["Sora"],
+                        "headline-sm": ["Sora"],
+                        "headline-md": ["Sora"],
+                        "body-md-bold": ["Figtree"],
+                        "body-md": ["Figtree"],
+                        "body-lg": ["Figtree"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600" }],
+                        "caption": ["13px", { "lineHeight": "19.5px", "fontWeight": "400" }],
+                        "headline-lg": ["28px", { "lineHeight": "36px", "fontWeight": "600" }],
+                        "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "500" }],
+                        "headline-md": ["22px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "body-md-bold": ["16px", { "lineHeight": "24px", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "27px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Figtree', sans-serif;
+            background-color: #faf8ff;
+            color: #181b28;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Sora', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface antialiased">
+<!-- Top App Bar (Header) -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-side h-target-min bg-surface border-b border-outline-variant transition-colors duration-200">
+<button aria-label="Voltar" class="w-10 h-10 flex items-center justify-center text-on-surface hover:bg-surface-container-low rounded-full transition-colors active:scale-95">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<div class="font-headline-md text-headline-md font-bold text-primary">BICO</div>
+<div class="w-10 h-10"></div> <!-- Placeholder for balance -->
+</header>
+<!-- Main Content -->
+<main class="flex-grow pt-[64px] pb-[84px] px-margin-side flex flex-col items-center max-w-[600px] mx-auto w-full">
+<!-- Progress Bar -->
+<div class="w-full mt-6 mb-8 flex flex-col items-center">
+<span class="font-caption text-caption text-on-surface-variant mb-2">Passo 1 de 2</span>
+<div class="w-full h-1 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary-container w-1/2 rounded-full transition-all duration-300"></div>
+</div>
+</div>
+<!-- Profile Photo Upload -->
+<div class="flex flex-col items-center mb-8 cursor-pointer group">
+<div class="w-24 h-24 rounded-full bg-surface-container flex items-center justify-center border border-outline-variant group-hover:border-primary-container transition-colors relative overflow-hidden">
+<span class="material-symbols-outlined text-outline group-hover:text-primary-container transition-colors text-3xl">photo_camera</span>
+<!-- Hidden input for file upload -->
+<input accept="image/*" aria-label="Adicionar foto de perfil" class="absolute inset-0 opacity-0 cursor-pointer" type="file"/>
+</div>
+<span class="mt-3 font-body-md text-body-md text-primary-container group-hover:underline">Adicionar foto</span>
+</div>
+<!-- Form Fields -->
+<div class="w-full space-y-4 mb-8">
+<!-- Cidade Input -->
+<div class="relative">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline">location_on</span>
+</div>
+<input aria-label="Cidade" class="w-full h-[52px] pl-10 pr-4 rounded-[10px] border border-outline-variant bg-surface text-on-surface font-body-md text-body-md focus:border-primary-container focus:ring-1 focus:ring-primary-container outline-none transition-all" placeholder="Cidade" type="text"/>
+</div>
+<!-- Bairro Input -->
+<div class="relative">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline">location_on</span>
+</div>
+<input aria-label="Bairro" class="w-full h-[52px] pl-10 pr-4 rounded-[10px] border border-outline-variant bg-surface text-on-surface font-body-md text-body-md focus:border-primary-container focus:ring-1 focus:ring-primary-container outline-none transition-all" placeholder="Bairro" type="text"/>
+</div>
+</div>
+<!-- Intent Selection -->
+<div class="w-full mb-8">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-4">Como você vai usar o BICO?</h2>
+<div class="flex flex-wrap gap-2 mb-2">
+<button class="h-[40px] px-4 rounded-full border border-outline-variant bg-surface text-on-surface font-body-md-bold text-body-md-bold hover:bg-surface-container transition-colors">
+                    Contratar
+                </button>
+<button class="h-[40px] px-4 rounded-full border border-outline-variant bg-surface text-on-surface font-body-md-bold text-body-md-bold hover:bg-surface-container transition-colors">
+                    Oferecer serviços
+                </button>
+<button class="h-[40px] px-4 rounded-full border border-primary-container bg-primary-container text-on-primary font-body-md-bold text-body-md-bold hover:bg-surface-tint transition-colors shadow-sm">
+                    Os dois
+                </button>
+</div>
+<p class="font-caption text-caption text-on-surface-variant">Você pode mudar isso depois.</p>
+</div>
+</main>
+<!-- Bottom Action Button -->
+<div class="fixed bottom-0 left-0 w-full bg-surface/90 backdrop-blur-sm border-t border-outline-variant p-margin-side z-40 flex justify-center shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)]">
+<button class="w-full max-w-[600px] h-[52px] rounded-[10px] bg-primary-container text-on-primary font-body-md-bold text-body-md-bold flex items-center justify-center hover:bg-surface-tint transition-colors active:scale-[0.98]">
+            Continuar
+        </button>
+</div>
+
+<div id="proto-fab" onclick="document.getElementById('proto-menu').style.display='flex'"
+ style="position:fixed;top:10px;right:10px;z-index:9999;width:34px;height:34px;border-radius:50%;
+ background:#1B2233cc;color:#fff;display:flex;align-items:center;justify-content:center;
+ font-size:16px;cursor:pointer;user-select:none;">&#9776;</div>
+<div id="proto-menu" style="display:none;position:fixed;inset:0;z-index:10000;background:#1B2233ee;
+ color:#fff;flex-direction:column;padding:24px;overflow:auto;font-family:Figtree,sans-serif;">
+ <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+  <strong style="font-family:Sora,sans-serif;font-size:18px;">Protótipo BICO — telas</strong>
+  <span onclick="document.getElementById('proto-menu').style.display='none'"
+   style="cursor:pointer;font-size:26px;line-height:1;">&times;</span></div>
+ <a href="boas-vindas.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Boas-vindas</a><a href="cadastro.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Cadastro</a><a href="setup-perfil.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Setup 1/2</a><a href="setup-prestador.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Setup 2/2</a><a href="feed.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Início (feed)</a><a href="publicar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Publicar trabalho</a><a href="buscar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Buscar</a><a href="resultados.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Resultados</a><a href="resultados-vazio.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Resultados sem rede</a><a href="perfil-prof.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Perfil do prestador</a><a href="confirmar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Confirmar contratação</a><a href="indicar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Criar indicação</a><a href="rede.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Rede</a><a href="rede-vazia.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Rede vazia</a><a href="buscar-pessoas.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Buscar pessoas</a><a href="perfil-ana.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Perfil de pessoa</a><a href="sino.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Notificações</a><a href="meu-perfil.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Meu perfil</a><a href="minhas-indicacoes.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Minhas indicações</a>
+ <p style="opacity:.6;font-size:12px;margin-top:16px;">Toques em WhatsApp, Ligar, Aceitar etc. mostram
+ uma simulação. Use a barra inferior e os cards para navegar.</p>
+</div>
+<div id="proto-toast" style="display:none;position:fixed;bottom:84px;left:50%;transform:translateX(-50%);
+ z-index:11000;background:#1B2233;color:#fff;padding:10px 18px;border-radius:10px;
+ font-family:Figtree,sans-serif;font-size:14px;max-width:88%;text-align:center;"></div>
+
+<script>
+function go(p){location.href=p;}
+function toast(m){var t=document.getElementById('proto-toast');t.textContent=m;
+ t.style.display='block';clearTimeout(window.__tt);window.__tt=setTimeout(()=>t.style.display='none',2200);}
+function bindText(txt, fn, opts){
+  opts=opts||{};var sel=opts.sel||'button, a, [role=button]';
+  var els=[...document.querySelectorAll(sel)].filter(e=>!e.closest('#proto-menu')&&!e.closest('#bico-tabbar'));
+  var hit=els.filter(e=>e.textContent.replace(/\s+/g,' ').trim().toLowerCase().includes(txt.toLowerCase()));
+  if(!hit.length && opts.any){
+    hit=[...document.querySelectorAll('h1,h2,h3,h4,p,span,div')]
+      .filter(e=>!e.closest('#proto-menu')&&e.children.length<=3&&
+        e.textContent.replace(/\s+/g,' ').trim().toLowerCase().includes(txt.toLowerCase()));
+    hit=hit.slice(0,1).map(e=>opts.card?(e.closest('.rounded-xl,.rounded-2xl,.rounded-lg,[class*=rounded]')||e):e);
+  }
+  hit.slice(0, opts.all?99:1).forEach(e=>{e.style.cursor='pointer';
+    e.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();fn();},true);});
+}
+function bindIcon(name, fn){
+  [...document.querySelectorAll('.material-symbols-outlined')]
+   .filter(e=>e.textContent.trim()===name&&!e.closest('#bico-tabbar')&&!e.closest('#proto-menu'))
+   .forEach(e=>{var t=e.closest('button,a')||e;t.style.cursor='pointer';
+     t.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();fn();},true);});
+}
+document.addEventListener('DOMContentLoaded',function(){
+  bindIcon('arrow_back',()=>history.length>1?history.back():go('feed.html'));
+  bindIcon('close',()=>history.length>1?history.back():go('feed.html'));
+  bindText("Continuar",function(){go('setup-prestador.html')},{});
+});
+</script>
+</body></html>

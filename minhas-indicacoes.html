@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Minhas Indicações - BICO</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&amp;family=Sora:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#dfe1f3",
+                        "on-primary-fixed-variant": "#3d2cb8",
+                        "on-primary-container": "#e2deff",
+                        "surface-container": "#ebedff",
+                        "on-secondary-container": "#006f62",
+                        "secondary": "#006b5e",
+                        "on-tertiary-fixed-variant": "#404659",
+                        "on-secondary": "#ffffff",
+                        "surface-bright": "#faf8ff",
+                        "secondary-fixed-dim": "#64dac5",
+                        "on-secondary-fixed": "#00201b",
+                        "primary-container": "#5b4fd6",
+                        "on-primary-fixed": "#130067",
+                        "primary-fixed": "#e3dfff",
+                        "outline-variant": "#c8c4d6",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed-variant": "#005046",
+                        "on-primary": "#ffffff",
+                        "background": "#faf8ff",
+                        "tertiary-container": "#5d6478",
+                        "surface-container-low": "#f3f3ff",
+                        "on-surface-variant": "#474554",
+                        "on-error-container": "#93000a",
+                        "surface-dim": "#d7d9eb",
+                        "secondary-container": "#7ff3de",
+                        "surface-tint": "#5549d0",
+                        "on-surface": "#181b28",
+                        "inverse-on-surface": "#eff0ff",
+                        "tertiary-fixed-dim": "#bfc6dd",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#dbe2f9",
+                        "inverse-surface": "#2d303d",
+                        "inverse-primary": "#c5c0ff",
+                        "error-container": "#ffdad6",
+                        "primary-fixed-dim": "#c5c0ff",
+                        "on-error": "#ffffff",
+                        "on-background": "#181b28",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-high": "#e5e7f9",
+                        "surface-container-highest": "#dfe1f3",
+                        "on-tertiary-fixed": "#141b2c",
+                        "primary": "#4233bd",
+                        "outline": "#787585",
+                        "tertiary": "#454c5f",
+                        "on-tertiary-container": "#dbe1f9",
+                        "secondary-fixed": "#82f6e1",
+                        "surface": "#faf8ff",
+                        "amber": {
+                            400: "#fbbf24"
+                        }
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "target-min": "48px",
+                        "unit": "8px",
+                        "margin-side": "16px",
+                        "gutter-card": "16px",
+                        "button-height": "52px",
+                        "bottom-nav-height": "72px"
+                    },
+                    "fontFamily": {
+                        "body-md-bold": ["Figtree", "sans-serif"],
+                        "headline-md": ["Sora", "sans-serif"],
+                        "label-caps": ["Figtree", "sans-serif"],
+                        "headline-lg": ["Sora", "sans-serif"],
+                        "headline-sm": ["Sora", "sans-serif"],
+                        "caption": ["Figtree", "sans-serif"],
+                        "body-md": ["Figtree", "sans-serif"],
+                        "body-lg": ["Figtree", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "body-md-bold": ["16px", {"lineHeight": "24px", "fontWeight": "500"}],
+                        "headline-md": ["22px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                        "headline-lg": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                        "headline-sm": ["18px", {"lineHeight": "24px", "fontWeight": "500"}],
+                        "caption": ["13px", {"lineHeight": "19.5px", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "27px", "fontWeight": "400"}],
+                        "headline-sm-mobile": ["16px", {"lineHeight": "24px", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .pb-safe { padding-bottom: env(safe-area-inset-bottom, 16px); }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .line-clamp-3 {
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  <style>body{padding-bottom:76px!important}</style></head>
+<body class="bg-background text-on-background font-body-md antialiased min-h-screen flex flex-col md:hidden">
+<!-- TopAppBar -->
+<header class="flex items-center justify-between px-margin-side h-button-height w-full z-50 bg-surface border-b border-outline-variant sticky top-0">
+<button aria-label="Voltar" class="w-target-min h-target-min flex items-center justify-start text-on-surface hover:bg-surface-container-low active:scale-95 transition-transform -ml-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">arrow_back</span>
+</button>
+<h1 class="font-headline-sm-mobile text-headline-sm-mobile text-primary flex-1 text-center font-extrabold tracking-tight">Indicações</h1>
+<button aria-label="Mais opções" class="w-target-min h-target-min flex items-center justify-end text-on-surface hover:bg-surface-container-low active:scale-95 transition-transform -mr-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">more_vert</span>
+</button>
+</header>
+<main class="flex-1 overflow-y-auto pb-bottom-nav-height">
+<!-- Segmented Control -->
+<div class="px-margin-side pt-unit pb-4 sticky top-0 bg-surface/95 backdrop-blur-sm z-40">
+<div class="flex p-1 bg-surface-container-highest rounded-lg">
+<button class="flex-1 py-2 font-body-md-bold text-body-md-bold bg-primary-container text-on-primary rounded-md shadow-sm transition-colors">
+                    Recebidas (14)
+                </button>
+<button class="flex-1 py-2 font-body-md-bold text-body-md-bold text-on-surface-variant hover:text-on-surface transition-colors">
+                    Feitas (3)
+                </button>
+</div>
+<!-- Summary Strip -->
+<div class="mt-4 flex items-center gap-1 font-caption text-caption text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-amber-400" style="font-variation-settings: 'FILL' 1;">star</span>
+<span>Média 4,8 · 14 indicações</span>
+</div>
+</div>
+<!-- Referrals List -->
+<div class="px-margin-side flex flex-col gap-gutter-card pb-6">
+<!-- Card 1 -->
+<article class="bg-surface border border-outline-variant rounded-xl p-gutter-card">
+<div class="flex items-start justify-between mb-3">
+<div class="flex items-center gap-3">
+<img alt="Avatar Ana Martins" class="w-10 h-10 rounded-full object-cover border border-outline-variant" data-alt="A close-up portrait of a friendly professional woman smiling warmly. The lighting is soft and flattering, creating a bright and approachable aesthetic. The background is slightly blurred but light-colored, fitting perfectly into a clean, modern UI design. The mood is trustworthy and communal." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdOf37nyTWZ6w6QEnVhL1AK4e9XLIePZwZY5-yKbPLCJT5Y1YaQkVoru7STItbvn1UNDMo605j3Q4-Hi735jM7yxQ00C7QE20CR8GTIEnhBUyGaKXtieUBH4UQsKYdVu6xlVCzyWbLYOqiBsgpDIlyrVPqgf2wUys4qmqXMET_Bw6bwopTegefL4rY3OHZSyxo8S4-TIl184RX3yVqQt1w1hG91rcHCY0z0a942nsR5rA3fxHR7JmXBV-24crJDoDvO5YyFZYt35U"/>
+<div>
+<h3 class="font-headline-sm-mobile text-headline-sm-mobile text-on-surface">Ana Martins</h3>
+<p class="font-caption text-caption text-on-surface-variant">sua conexão</p>
+</div>
+</div>
+<button class="text-on-surface-variant h-8 w-8 flex items-center justify-center -mr-2 -mt-2">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+<div class="flex items-center gap-1 mb-2 text-amber-400">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-3 line-clamp-3">
+                    "O João é extremamente profissional. Trocou toda a fiação da minha cozinha com muita agilidade e organização. Recomendo muito!"
+                </p>
+<div class="font-caption text-caption text-on-surface-variant">
+                    há 3 dias
+                </div>
+</article>
+<!-- Card 2 -->
+<article class="bg-surface border border-outline-variant rounded-xl p-gutter-card">
+<div class="flex items-start justify-between mb-3">
+<div class="flex items-center gap-3">
+<img alt="Avatar Carlos Mendes" class="w-10 h-10 rounded-full object-cover border border-outline-variant" data-alt="A portrait of an approachable man with a friendly expression. He is wearing casual professional clothing. The background is clean and bright, utilizing soft natural light. The overall style is modern and trustworthy, matching a clean light-mode UI." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4DNWeKcZpN6vG7BdcQrCseCCACtSL10rnvZ9BKEBVLG3v6_Bwl1p05Nh3cHXUMG5PAxeEFP1wVyfUjzkl8V-4hZJkTeo1h4XsgcGnruEhJMSCJL9tTJT917GvzddMbRA2zGQCrLibyPuulQoUyp08tleljTi8aD0PkHbSDmgGKGwbAB4-488c20er7SSCFDqjJ6VeCKRKYXh8spAR4FvvkvjqtPqpXTq-K9sSK7eswI_5M8tkharRkMnXA90inGl6QlbPsBZcHIg"/>
+<div>
+<h3 class="font-headline-sm-mobile text-headline-sm-mobile text-on-surface">Carlos Mendes</h3>
+<p class="font-caption text-caption text-on-surface-variant">sua conexão</p>
+</div>
+</div>
+<button class="text-on-surface-variant h-8 w-8 flex items-center justify-center -mr-2 -mt-2">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+<div class="flex items-center gap-1 mb-2 text-amber-400">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-outline-variant" style="font-variation-settings: 'FILL' 0;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-3 line-clamp-3">
+                    "Instalou o chuveiro e resolveu um problema no quadro de luz que outros não conseguiram. Muito honesto e pontual."
+                </p>
+<div class="font-caption text-caption text-on-surface-variant">
+                    há 1 semana
+                </div>
+</article>
+<!-- Card 3 -->
+<article class="bg-surface border border-outline-variant rounded-xl p-gutter-card">
+<div class="flex items-start justify-between mb-3">
+<div class="flex items-center gap-3">
+<img alt="Avatar Beatriz Oliveira" class="w-10 h-10 rounded-full object-cover border border-outline-variant" data-alt="A portrait of a smiling woman looking directly at the camera. The lighting is crisp and the background is a solid light gray, ensuring the focus remains on her expression. The image conveys warmth, trust, and professionalism, suitable for a community marketplace app." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBq8rABpQ3VYq2BpmFj3wueqMCFK09sik_oEJUy-9imApbft8AM_dTfhwhZG12_1ZKetJXPH_cDJP900jacKmYuo7a-ZyVulxdcIAEfHzyV5qFEgYKN57-JMMWdvDsX08NtKCwpdn7Cvs2eys1Y5qSJleO5nR_g_MXf5sg5LgG_AZ9B_Fj-LGUYCX4LQQ0J9mX_65zIJHSqf_AjSFR-OQOJQkaXWkuc7GfWDT8EzLAofxqwq1jTrvXVhX5yv6mCRscukiaJAgKFvWs"/>
+<div>
+<h3 class="font-headline-sm-mobile text-headline-sm-mobile text-on-surface">Beatriz Oliveira</h3>
+<p class="font-caption text-caption text-on-surface-variant">sua conexão</p>
+</div>
+</div>
+<button class="text-on-surface-variant h-8 w-8 flex items-center justify-center -mr-2 -mt-2">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+<div class="flex items-center gap-1 mb-2 text-amber-400">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-3 line-clamp-3">
+                    "Excelente atendimento. Explicou tudo o que precisava ser feito e o preço foi justo. Serviço de primeira qualidade."
+                </p>
+<div class="font-caption text-caption text-on-surface-variant">
+                    há 2 semanas
+                </div>
+</article>
+</div>
+</main>
+<!-- BottomNavBar -->
+
+<nav id="bico-tabbar" style="position:fixed;bottom:0;left:0;right:0;z-index:9000;display:flex;justify-content:space-around;align-items:center;height:64px;background:#FAFAFC;border-top:1px solid #E6E6EF;padding-bottom:env(safe-area-inset-bottom);"><a href="feed.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5E6170;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;">home</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Início</span></a><a href="buscar.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5E6170;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;">search</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Buscar</span></a><a href="rede.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5E6170;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;">group</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Rede</span></a><a href="sino.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5E6170;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;">notifications</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Sino</span></a><a href="meu-perfil.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5B4FD6;font-weight:600;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;font-variation-settings:'FILL' 1;">person</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Perfil</span></a></nav>
+<div id="proto-fab" onclick="document.getElementById('proto-menu').style.display='flex'"
+ style="position:fixed;top:10px;right:10px;z-index:9999;width:34px;height:34px;border-radius:50%;
+ background:#1B2233cc;color:#fff;display:flex;align-items:center;justify-content:center;
+ font-size:16px;cursor:pointer;user-select:none;">&#9776;</div>
+<div id="proto-menu" style="display:none;position:fixed;inset:0;z-index:10000;background:#1B2233ee;
+ color:#fff;flex-direction:column;padding:24px;overflow:auto;font-family:Figtree,sans-serif;">
+ <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+  <strong style="font-family:Sora,sans-serif;font-size:18px;">Protótipo BICO — telas</strong>
+  <span onclick="document.getElementById('proto-menu').style.display='none'"
+   style="cursor:pointer;font-size:26px;line-height:1;">&times;</span></div>
+ <a href="boas-vindas.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Boas-vindas</a><a href="cadastro.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Cadastro</a><a href="setup-perfil.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Setup 1/2</a><a href="setup-prestador.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Setup 2/2</a><a href="feed.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Início (feed)</a><a href="publicar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Publicar trabalho</a><a href="buscar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Buscar</a><a href="resultados.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Resultados</a><a href="resultados-vazio.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Resultados sem rede</a><a href="perfil-prof.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Perfil do prestador</a><a href="confirmar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Confirmar contratação</a><a href="indicar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Criar indicação</a><a href="rede.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Rede</a><a href="rede-vazia.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Rede vazia</a><a href="buscar-pessoas.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Buscar pessoas</a><a href="perfil-ana.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Perfil de pessoa</a><a href="sino.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Notificações</a><a href="meu-perfil.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Meu perfil</a><a href="minhas-indicacoes.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Minhas indicações</a>
+ <p style="opacity:.6;font-size:12px;margin-top:16px;">Toques em WhatsApp, Ligar, Aceitar etc. mostram
+ uma simulação. Use a barra inferior e os cards para navegar.</p>
+</div>
+<div id="proto-toast" style="display:none;position:fixed;bottom:84px;left:50%;transform:translateX(-50%);
+ z-index:11000;background:#1B2233;color:#fff;padding:10px 18px;border-radius:10px;
+ font-family:Figtree,sans-serif;font-size:14px;max-width:88%;text-align:center;"></div>
+
+<script>
+function go(p){location.href=p;}
+function toast(m){var t=document.getElementById('proto-toast');t.textContent=m;
+ t.style.display='block';clearTimeout(window.__tt);window.__tt=setTimeout(()=>t.style.display='none',2200);}
+function bindText(txt, fn, opts){
+  opts=opts||{};var sel=opts.sel||'button, a, [role=button]';
+  var els=[...document.querySelectorAll(sel)].filter(e=>!e.closest('#proto-menu')&&!e.closest('#bico-tabbar'));
+  var hit=els.filter(e=>e.textContent.replace(/\s+/g,' ').trim().toLowerCase().includes(txt.toLowerCase()));
+  if(!hit.length && opts.any){
+    hit=[...document.querySelectorAll('h1,h2,h3,h4,p,span,div')]
+      .filter(e=>!e.closest('#proto-menu')&&e.children.length<=3&&
+        e.textContent.replace(/\s+/g,' ').trim().toLowerCase().includes(txt.toLowerCase()));
+    hit=hit.slice(0,1).map(e=>opts.card?(e.closest('.rounded-xl,.rounded-2xl,.rounded-lg,[class*=rounded]')||e):e);
+  }
+  hit.slice(0, opts.all?99:1).forEach(e=>{e.style.cursor='pointer';
+    e.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();fn();},true);});
+}
+function bindIcon(name, fn){
+  [...document.querySelectorAll('.material-symbols-outlined')]
+   .filter(e=>e.textContent.trim()===name&&!e.closest('#bico-tabbar')&&!e.closest('#proto-menu'))
+   .forEach(e=>{var t=e.closest('button,a')||e;t.style.cursor='pointer';
+     t.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();fn();},true);});
+}
+document.addEventListener('DOMContentLoaded',function(){
+  bindIcon('arrow_back',()=>history.length>1?history.back():go('feed.html'));
+  bindIcon('close',()=>history.length>1?history.back():go('feed.html'));
+  
+});
+</script>
+</body></html>

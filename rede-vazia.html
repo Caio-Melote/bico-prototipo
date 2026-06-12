@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rede - Conexões</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&amp;family=Figtree:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-error-container": "#93000a",
+                      "on-tertiary-fixed-variant": "#404659",
+                      "tertiary-fixed": "#dbe2f9",
+                      "primary": "#4233bd",
+                      "tertiary-container": "#5d6478",
+                      "outline": "#787585",
+                      "on-error": "#ffffff",
+                      "secondary-fixed": "#82f6e1",
+                      "error": "#ba1a1a",
+                      "secondary-fixed-dim": "#64dac5",
+                      "on-primary-fixed-variant": "#3d2cb8",
+                      "primary-container": "#5b4fd6",
+                      "surface-container-highest": "#dfe1f3",
+                      "background": "#faf8ff",
+                      "surface-container-low": "#f3f3ff",
+                      "outline-variant": "#c8c4d6",
+                      "tertiary": "#454c5f",
+                      "on-tertiary-container": "#dbe1f9",
+                      "on-secondary": "#ffffff",
+                      "on-tertiary": "#ffffff",
+                      "on-primary-container": "#e2deff",
+                      "inverse-primary": "#c5c0ff",
+                      "on-surface": "#181b28",
+                      "surface-tint": "#5549d0",
+                      "surface-container-high": "#e5e7f9",
+                      "on-tertiary-fixed": "#141b2c",
+                      "on-secondary-fixed": "#00201b",
+                      "on-background": "#181b28",
+                      "surface-container": "#ebedff",
+                      "on-primary-fixed": "#130067",
+                      "tertiary-fixed-dim": "#bfc6dd",
+                      "error-container": "#ffdad6",
+                      "on-surface-variant": "#474554",
+                      "surface-bright": "#faf8ff",
+                      "surface-dim": "#d7d9eb",
+                      "secondary-container": "#7ff3de",
+                      "surface-variant": "#dfe1f3",
+                      "surface": "#faf8ff",
+                      "on-primary": "#ffffff",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary": "#006b5e",
+                      "inverse-surface": "#2d303d",
+                      "primary-fixed": "#e3dfff",
+                      "on-secondary-fixed-variant": "#005046",
+                      "on-secondary-container": "#006f62",
+                      "inverse-on-surface": "#eff0ff",
+                      "primary-fixed-dim": "#c5c0ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "button-height": "52px",
+                      "target-min": "48px",
+                      "margin-side": "16px",
+                      "gutter-card": "16px",
+                      "unit": "8px"
+              },
+              "fontFamily": {
+                      "headline-sm": ["Sora"],
+                      "body-md-bold": ["Figtree"],
+                      "body-md": ["Figtree"],
+                      "headline-md": ["Sora"],
+                      "caption": ["Figtree"],
+                      "body-lg": ["Figtree"],
+                      "label-caps": ["Figtree"],
+                      "headline-lg": ["Sora"]
+              },
+              "fontSize": {
+                      "headline-sm": ["18px", {"lineHeight": "24px", "fontWeight": "500"}],
+                      "body-md-bold": ["16px", {"lineHeight": "24px", "fontWeight": "500"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-md": ["22px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "caption": ["13px", {"lineHeight": "19.5px", "fontWeight": "400"}],
+                      "body-lg": ["18px", {"lineHeight": "27px", "fontWeight": "400"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                      "headline-lg": ["28px", {"lineHeight": "36px", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+        .pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+      </style>
+<style>body{padding-bottom:76px!important}</style></head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-md text-body-md pb-[72px] md:pb-0">
+<!-- TopAppBar -->
+<header class="bg-surface text-primary font-headline-sm text-headline-sm w-full top-0 sticky border-b border-outline-variant flat no shadows flex items-center px-margin-side h-target-min w-full max-w-7xl mx-auto z-40 hidden md:flex">
+<span class="material-symbols-outlined mr-unit text-primary">search</span>
+<h1 class="font-headline-md text-headline-md text-primary flex-1">Buscar conexões</h1>
+</header>
+<!-- Mobile Top Header Contextual -->
+<header class="bg-surface text-primary font-headline-sm text-headline-sm w-full top-0 sticky border-b border-outline-variant flat no shadows flex items-center px-margin-side h-target-min w-full max-w-7xl mx-auto z-40 md:hidden">
+<h1 class="font-headline-md text-headline-md text-primary flex-1">Rede</h1>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 w-full max-w-7xl mx-auto px-margin-side pt-unit flex flex-col relative h-full">
+<!-- Search Field -->
+<div class="mt-4 mb-12">
+<div class="relative flex items-center w-full">
+<span class="material-symbols-outlined absolute left-4 text-primary">search</span>
+<input class="w-full h-button-height pl-12 pr-4 bg-surface-container-lowest border-2 border-primary-container rounded-[10px] focus:outline-none focus:ring-0 text-on-surface font-body-md text-body-md placeholder-outline transition-colors" placeholder="Buscar pessoas por nome ou telefone" type="text"/>
+</div>
+</div>
+<!-- Empty State Content -->
+<div class="flex-1 flex flex-col items-center justify-center text-center px-4 max-w-md mx-auto -mt-20">
+<!-- Hummingbird Illustration -->
+<div class="w-32 h-32 mb-6">
+<img alt="Ícone de beija-flor minimalista" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLuesmCZKUMYsRsnGRMEfH9vZYBqp0uSauB2g7oqg-BwwZ4Y_0zg4PvVJx65E7MqbCWZVA7U-7ibuYNfDDzFwLHZKNYcn2roBBoVJJnvDjJXwkbCKW5UAlyfWRy2uZyQrNEusjFW3cGFrlyGE5hBoggL8qGZSmqOGUaFl4XgmNAFUT7dujTas3KjmkpQcnu3741huo04OrFRZtwyOIktV-PHHTRFt4rElZ-_Yg0LhWXDxQTwD9o8mG7_5hQ"/>
+</div>
+<!-- Typography -->
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-unit">Quem você conhece?</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Procure pessoas pelo nome ou telefone — as indicações delas valem ouro na hora de contratar.</p>
+</div>
+</main>
+<!-- BottomNavBar -->
+
+<nav id="bico-tabbar" style="position:fixed;bottom:0;left:0;right:0;z-index:9000;display:flex;justify-content:space-around;align-items:center;height:64px;background:#FAFAFC;border-top:1px solid #E6E6EF;padding-bottom:env(safe-area-inset-bottom);"><a href="feed.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5E6170;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;">home</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Início</span></a><a href="buscar.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5E6170;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;">search</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Buscar</span></a><a href="rede.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5B4FD6;font-weight:600;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;font-variation-settings:'FILL' 1;">group</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Rede</span></a><a href="sino.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5E6170;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;">notifications</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Sino</span></a><a href="meu-perfil.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5E6170;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;">person</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Perfil</span></a></nav>
+<div id="proto-fab" onclick="document.getElementById('proto-menu').style.display='flex'"
+ style="position:fixed;top:10px;right:10px;z-index:9999;width:34px;height:34px;border-radius:50%;
+ background:#1B2233cc;color:#fff;display:flex;align-items:center;justify-content:center;
+ font-size:16px;cursor:pointer;user-select:none;">&#9776;</div>
+<div id="proto-menu" style="display:none;position:fixed;inset:0;z-index:10000;background:#1B2233ee;
+ color:#fff;flex-direction:column;padding:24px;overflow:auto;font-family:Figtree,sans-serif;">
+ <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+  <strong style="font-family:Sora,sans-serif;font-size:18px;">Protótipo BICO — telas</strong>
+  <span onclick="document.getElementById('proto-menu').style.display='none'"
+   style="cursor:pointer;font-size:26px;line-height:1;">&times;</span></div>
+ <a href="boas-vindas.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Boas-vindas</a><a href="cadastro.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Cadastro</a><a href="setup-perfil.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Setup 1/2</a><a href="setup-prestador.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Setup 2/2</a><a href="feed.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Início (feed)</a><a href="publicar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Publicar trabalho</a><a href="buscar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Buscar</a><a href="resultados.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Resultados</a><a href="resultados-vazio.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Resultados sem rede</a><a href="perfil-prof.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Perfil do prestador</a><a href="confirmar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Confirmar contratação</a><a href="indicar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Criar indicação</a><a href="rede.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Rede</a><a href="rede-vazia.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Rede vazia</a><a href="buscar-pessoas.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Buscar pessoas</a><a href="perfil-ana.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Perfil de pessoa</a><a href="sino.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Notificações</a><a href="meu-perfil.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Meu perfil</a><a href="minhas-indicacoes.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Minhas indicações</a>
+ <p style="opacity:.6;font-size:12px;margin-top:16px;">Toques em WhatsApp, Ligar, Aceitar etc. mostram
+ uma simulação. Use a barra inferior e os cards para navegar.</p>
+</div>
+<div id="proto-toast" style="display:none;position:fixed;bottom:84px;left:50%;transform:translateX(-50%);
+ z-index:11000;background:#1B2233;color:#fff;padding:10px 18px;border-radius:10px;
+ font-family:Figtree,sans-serif;font-size:14px;max-width:88%;text-align:center;"></div>
+
+<script>
+function go(p){location.href=p;}
+function toast(m){var t=document.getElementById('proto-toast');t.textContent=m;
+ t.style.display='block';clearTimeout(window.__tt);window.__tt=setTimeout(()=>t.style.display='none',2200);}
+function bindText(txt, fn, opts){
+  opts=opts||{};var sel=opts.sel||'button, a, [role=button]';
+  var els=[...document.querySelectorAll(sel)].filter(e=>!e.closest('#proto-menu')&&!e.closest('#bico-tabbar'));
+  var hit=els.filter(e=>e.textContent.replace(/\s+/g,' ').trim().toLowerCase().includes(txt.toLowerCase()));
+  if(!hit.length && opts.any){
+    hit=[...document.querySelectorAll('h1,h2,h3,h4,p,span,div')]
+      .filter(e=>!e.closest('#proto-menu')&&e.children.length<=3&&
+        e.textContent.replace(/\s+/g,' ').trim().toLowerCase().includes(txt.toLowerCase()));
+    hit=hit.slice(0,1).map(e=>opts.card?(e.closest('.rounded-xl,.rounded-2xl,.rounded-lg,[class*=rounded]')||e):e);
+  }
+  hit.slice(0, opts.all?99:1).forEach(e=>{e.style.cursor='pointer';
+    e.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();fn();},true);});
+}
+function bindIcon(name, fn){
+  [...document.querySelectorAll('.material-symbols-outlined')]
+   .filter(e=>e.textContent.trim()===name&&!e.closest('#bico-tabbar')&&!e.closest('#proto-menu'))
+   .forEach(e=>{var t=e.closest('button,a')||e;t.style.cursor='pointer';
+     t.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();fn();},true);});
+}
+document.addEventListener('DOMContentLoaded',function(){
+  bindIcon('arrow_back',()=>history.length>1?history.back():go('feed.html'));
+  bindIcon('close',()=>history.length>1?history.back():go('feed.html'));
+  bindText("Buscar pessoas",function(){go('buscar-pessoas.html')},{"sel": "input,div", "any": 1});
+});
+</script>
+</body></html>

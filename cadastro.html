@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>BICO - Sign Up</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Sora:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#dfe1f3",
+                        "surface-container-low": "#f3f3ff",
+                        "surface-tint": "#5549d0",
+                        "primary": "#4233bd",
+                        "on-surface": "#181b28",
+                        "error": "#ba1a1a",
+                        "on-secondary-container": "#006f62",
+                        "on-tertiary-container": "#dbe1f9",
+                        "on-error-container": "#93000a",
+                        "surface": "#faf8ff",
+                        "secondary-fixed": "#82f6e1",
+                        "on-error": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "background": "#faf8ff",
+                        "outline": "#787585",
+                        "tertiary-fixed": "#dbe2f9",
+                        "on-primary-fixed-variant": "#3d2cb8",
+                        "on-primary-container": "#e2deff",
+                        "primary-fixed-dim": "#c5c0ff",
+                        "inverse-on-surface": "#eff0ff",
+                        "outline-variant": "#c8c4d6",
+                        "on-surface-variant": "#474554",
+                        "on-primary-fixed": "#130067",
+                        "on-tertiary-fixed": "#141b2c",
+                        "tertiary-fixed-dim": "#bfc6dd",
+                        "secondary": "#006b5e",
+                        "surface-container-high": "#e5e7f9",
+                        "primary-container": "#5b4fd6",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#e3dfff",
+                        "surface-dim": "#d7d9eb",
+                        "tertiary": "#454c5f",
+                        "surface-container": "#ebedff",
+                        "tertiary-container": "#5d6478",
+                        "error-container": "#ffdad6",
+                        "on-background": "#181b28",
+                        "surface-bright": "#faf8ff",
+                        "secondary-fixed-dim": "#64dac5",
+                        "on-tertiary-fixed-variant": "#404659",
+                        "on-secondary-fixed": "#00201b",
+                        "on-secondary-fixed-variant": "#005046",
+                        "secondary-container": "#7ff3de",
+                        "surface-container-highest": "#dfe1f3",
+                        "on-primary": "#ffffff",
+                        "inverse-primary": "#c5c0ff",
+                        "inverse-surface": "#2d303d"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "target-min": "48px",
+                        "button-height": "52px",
+                        "unit": "8px",
+                        "gutter-card": "16px",
+                        "margin-side": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Sora", "sans-serif"],
+                        "body-md-bold": ["Figtree", "sans-serif"],
+                        "caption": ["Figtree", "sans-serif"],
+                        "label-caps": ["Figtree", "sans-serif"],
+                        "headline-sm": ["Sora", "sans-serif"],
+                        "body-md": ["Figtree", "sans-serif"],
+                        "body-lg": ["Figtree", "sans-serif"],
+                        "headline-lg": ["Sora", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["22px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "body-md-bold": ["16px", { "lineHeight": "24px", "fontWeight": "500" }],
+                        "caption": ["13px", { "lineHeight": "19.5px", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600" }],
+                        "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "27px", "fontWeight": "400" }],
+                        "headline-lg": ["28px", { "lineHeight": "36px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #faf8ff;
+        }
+        .bico-input {
+            border: 1px solid #E6E6EF;
+            border-radius: 10px;
+            background-color: #FFFFFF;
+            transition: border-color 0.2s;
+        }
+        .bico-input:focus-within {
+            border-width: 2px;
+            border-color: #5B4FD6;
+            margin: -1px; /* Compensate for border width change to avoid layout shift */
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background min-h-screen flex flex-col items-center justify-center p-margin-side text-on-background font-body-md">
+<!-- Main Container -->
+<main class="w-full max-w-[400px] flex flex-col gap-[32px] bg-surface-container-lowest p-[24px] rounded-[12px] border border-[#E6E6EF] shadow-sm">
+<!-- Header -->
+<header class="text-center w-full mt-2 mb-4">
+<h1 class="font-headline-lg text-headline-lg text-[#1B2233]">BICO</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Crie sua conta</p>
+</header>
+<!-- Form -->
+<form class="flex flex-col gap-4">
+<!-- Nome -->
+<div class="flex flex-col gap-1">
+<label class="font-caption text-caption text-on-surface-variant pl-1" for="nome">Nome completo</label>
+<div class="bico-input flex items-center h-target-min px-4">
+<input class="w-full bg-transparent border-none p-0 focus:ring-0 font-body-md text-body-md text-on-background placeholder-outline-variant outline-none" id="nome" name="nome" placeholder="Seu nome completo" type="text"/>
+</div>
+</div>
+<!-- Telefone ou E-mail -->
+<div class="flex flex-col gap-1">
+<label class="font-caption text-caption text-on-surface-variant pl-1" for="contato">Telefone ou e-mail</label>
+<div class="bico-input flex items-center h-target-min px-4">
+<input class="w-full bg-transparent border-none p-0 focus:ring-0 font-body-md text-body-md text-on-background placeholder-outline-variant outline-none" id="contato" name="contato" placeholder="Seu e-mail ou número" type="text"/>
+</div>
+</div>
+<!-- Senha -->
+<div class="flex flex-col gap-1">
+<label class="font-caption text-caption text-on-surface-variant pl-1" for="senha">Senha</label>
+<div class="bico-input flex items-center h-target-min px-4">
+<input class="w-full bg-transparent border-none p-0 focus:ring-0 font-body-md text-body-md text-on-background placeholder-outline-variant outline-none" id="senha" name="senha" placeholder="Sua senha" type="password"/>
+<button class="ml-2 text-outline-variant hover:text-on-surface transition-colors flex items-center justify-center" type="button">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">visibility</span>
+</button>
+</div>
+</div>
+<!-- Primary Action -->
+<button class="w-full h-button-height mt-4 bg-primary-container text-on-primary rounded-[10px] font-body-md-bold text-body-md-bold hover:brightness-90 transition-all active:scale-[0.98] flex items-center justify-center" type="submit">
+                Criar conta
+            </button>
+</form>
+<!-- Divider -->
+<div class="flex items-center gap-4 w-full my-2">
+<div class="flex-1 h-[1px] bg-[#E6E6EF]"></div>
+<span class="font-caption text-caption text-on-surface-variant">ou continue com</span>
+<div class="flex-1 h-[1px] bg-[#E6E6EF]"></div>
+</div>
+<!-- Social Logins -->
+<div class="flex flex-col gap-3">
+<button class="w-full h-button-height flex items-center justify-center gap-3 border border-[#E6E6EF] rounded-[10px] bg-surface-container-lowest font-body-md-bold text-body-md-bold text-on-background hover:bg-surface-variant transition-colors active:scale-[0.98]">
+<!-- Google Icon SVG (simplified monochrome representation) -->
+<svg fill="none" height="24" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#181B28"></path>
+<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#181B28"></path>
+<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#181B28"></path>
+<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#181B28"></path>
+</svg>
+                Google
+            </button>
+<button class="w-full h-button-height flex items-center justify-center gap-3 border border-[#E6E6EF] rounded-[10px] bg-surface-container-lowest font-body-md-bold text-body-md-bold text-on-background hover:bg-surface-variant transition-colors active:scale-[0.98]">
+<!-- Apple Icon SVG -->
+<svg fill="none" height="24" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M16.637 10.155c-.046 2.378 2.073 3.195 2.095 3.205-.018.064-.32 1.107-1.053 2.186-.634.932-1.298 1.854-2.316 1.874-1.002.022-1.326-.596-2.476-.596-1.152 0-1.511.574-2.495.618-1.02.044-1.768-.98-2.404-1.91-1.306-1.89-2.305-5.327-1.63-7.663.336-1.155 1.155-1.928 2.032-2.368.966-.484 1.999-.512 2.502-.512.984 0 1.92.42 2.535.42.615 0 1.768-.42 2.96-.42.44 0 1.688.04 2.593.682-1.597.98-1.564 2.454-1.543 2.524" fill="#181B28"></path>
+<path d="M14.985 3.335c.535-.658.895-1.572.797-2.483-.787.032-1.737.524-2.293 1.173-.496.58-.927 1.51-.81 2.404.878.068 1.768-.442 2.306-1.094" fill="#181B28"></path>
+</svg>
+                Apple
+            </button>
+</div>
+<!-- Footer -->
+<footer class="text-center w-full mt-4">
+<span class="font-body-md text-body-md text-on-surface-variant">Já tem conta? </span>
+<a class="font-body-md-bold text-body-md-bold text-[#5B4FD6] hover:underline" href="#">Entrar</a>
+</footer>
+</main>
+
+<div id="proto-fab" onclick="document.getElementById('proto-menu').style.display='flex'"
+ style="position:fixed;top:10px;right:10px;z-index:9999;width:34px;height:34px;border-radius:50%;
+ background:#1B2233cc;color:#fff;display:flex;align-items:center;justify-content:center;
+ font-size:16px;cursor:pointer;user-select:none;">&#9776;</div>
+<div id="proto-menu" style="display:none;position:fixed;inset:0;z-index:10000;background:#1B2233ee;
+ color:#fff;flex-direction:column;padding:24px;overflow:auto;font-family:Figtree,sans-serif;">
+ <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+  <strong style="font-family:Sora,sans-serif;font-size:18px;">Protótipo BICO — telas</strong>
+  <span onclick="document.getElementById('proto-menu').style.display='none'"
+   style="cursor:pointer;font-size:26px;line-height:1;">&times;</span></div>
+ <a href="boas-vindas.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Boas-vindas</a><a href="cadastro.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Cadastro</a><a href="setup-perfil.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Setup 1/2</a><a href="setup-prestador.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Setup 2/2</a><a href="feed.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Início (feed)</a><a href="publicar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Publicar trabalho</a><a href="buscar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Buscar</a><a href="resultados.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Resultados</a><a href="resultados-vazio.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Resultados sem rede</a><a href="perfil-prof.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Perfil do prestador</a><a href="confirmar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Confirmar contratação</a><a href="indicar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Criar indicação</a><a href="rede.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Rede</a><a href="rede-vazia.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Rede vazia</a><a href="buscar-pessoas.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Buscar pessoas</a><a href="perfil-ana.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Perfil de pessoa</a><a href="sino.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Notificações</a><a href="meu-perfil.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Meu perfil</a><a href="minhas-indicacoes.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Minhas indicações</a>
+ <p style="opacity:.6;font-size:12px;margin-top:16px;">Toques em WhatsApp, Ligar, Aceitar etc. mostram
+ uma simulação. Use a barra inferior e os cards para navegar.</p>
+</div>
+<div id="proto-toast" style="display:none;position:fixed;bottom:84px;left:50%;transform:translateX(-50%);
+ z-index:11000;background:#1B2233;color:#fff;padding:10px 18px;border-radius:10px;
+ font-family:Figtree,sans-serif;font-size:14px;max-width:88%;text-align:center;"></div>
+
+<script>
+function go(p){location.href=p;}
+function toast(m){var t=document.getElementById('proto-toast');t.textContent=m;
+ t.style.display='block';clearTimeout(window.__tt);window.__tt=setTimeout(()=>t.style.display='none',2200);}
+function bindText(txt, fn, opts){
+  opts=opts||{};var sel=opts.sel||'button, a, [role=button]';
+  var els=[...document.querySelectorAll(sel)].filter(e=>!e.closest('#proto-menu')&&!e.closest('#bico-tabbar'));
+  var hit=els.filter(e=>e.textContent.replace(/\s+/g,' ').trim().toLowerCase().includes(txt.toLowerCase()));
+  if(!hit.length && opts.any){
+    hit=[...document.querySelectorAll('h1,h2,h3,h4,p,span,div')]
+      .filter(e=>!e.closest('#proto-menu')&&e.children.length<=3&&
+        e.textContent.replace(/\s+/g,' ').trim().toLowerCase().includes(txt.toLowerCase()));
+    hit=hit.slice(0,1).map(e=>opts.card?(e.closest('.rounded-xl,.rounded-2xl,.rounded-lg,[class*=rounded]')||e):e);
+  }
+  hit.slice(0, opts.all?99:1).forEach(e=>{e.style.cursor='pointer';
+    e.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();fn();},true);});
+}
+function bindIcon(name, fn){
+  [...document.querySelectorAll('.material-symbols-outlined')]
+   .filter(e=>e.textContent.trim()===name&&!e.closest('#bico-tabbar')&&!e.closest('#proto-menu'))
+   .forEach(e=>{var t=e.closest('button,a')||e;t.style.cursor='pointer';
+     t.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();fn();},true);});
+}
+document.addEventListener('DOMContentLoaded',function(){
+  bindIcon('arrow_back',()=>history.length>1?history.back():go('feed.html'));
+  bindIcon('close',()=>history.length>1?history.back():go('feed.html'));
+  bindText("Criar conta",function(){go('setup-perfil.html')},{});
+  bindText("Entrar",function(){go('feed.html')},{});
+  bindText("Google",function(){go('setup-perfil.html')},{});
+  bindText("Apple",function(){go('setup-perfil.html')},{});
+});
+</script>
+</body></html>

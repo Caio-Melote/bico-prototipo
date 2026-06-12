@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>BICO - Início</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&amp;family=Sora:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "background": "#faf8ff",
+                        "primary": "#4233bd",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#dbe2f9",
+                        "on-tertiary-fixed": "#141b2c",
+                        "surface-container": "#ebedff",
+                        "on-tertiary": "#ffffff",
+                        "secondary-container": "#7ff3de",
+                        "tertiary-fixed-dim": "#bfc6dd",
+                        "surface-dim": "#d7d9eb",
+                        "primary-fixed": "#e3dfff",
+                        "on-secondary": "#ffffff",
+                        "on-primary-container": "#e2deff",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#5d6478",
+                        "on-primary-fixed-variant": "#3d2cb8",
+                        "on-primary-fixed": "#130067",
+                        "error-container": "#ffdad6",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#dfe1f3",
+                        "surface-container-high": "#e5e7f9",
+                        "primary-fixed-dim": "#c5c0ff",
+                        "tertiary": "#454c5f",
+                        "surface-container-low": "#f3f3ff",
+                        "on-surface": "#181b28",
+                        "surface-tint": "#5549d0",
+                        "inverse-on-surface": "#eff0ff",
+                        "on-secondary-container": "#006f62",
+                        "secondary": "#006b5e",
+                        "secondary-fixed-dim": "#64dac5",
+                        "primary-container": "#5b4fd6",
+                        "on-tertiary-fixed-variant": "#404659",
+                        "surface": "#faf8ff",
+                        "secondary-fixed": "#82f6e1",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-container": "#dbe1f9",
+                        "surface-variant": "#dfe1f3",
+                        "surface-bright": "#faf8ff",
+                        "on-secondary-fixed": "#00201b",
+                        "error": "#ba1a1a",
+                        "outline-variant": "#c8c4d6",
+                        "inverse-surface": "#2d303d",
+                        "on-secondary-fixed-variant": "#005046",
+                        "outline": "#787585",
+                        "inverse-primary": "#c5c0ff",
+                        "on-surface-variant": "#474554",
+                        "on-background": "#181b28",
+                        
+                        "bico-text": "#1B2233",
+                        "bico-subtext": "#5E6170",
+                        "bico-border": "#E6E6EF",
+                        "bico-card-bg": "#FFFFFF",
+                        "bico-mission-bg": "#EFEDFB",
+                        "bico-selo-bg": "#E4F5F1",
+                        "bico-selo-border": "#2FAE9B",
+                        "bico-selo-text": "#14655A",
+                        "bico-amber": "#F59E0B"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px",
+                        "card": "12px",
+                        "button": "10px"
+                    },
+                    "spacing": {
+                        "margin-side": "16px",
+                        "target-min": "48px",
+                        "gutter-card": "16px",
+                        "button-height": "52px",
+                        "unit": "8px",
+                        "bottom-nav-height": "64px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Sora", "sans-serif"],
+                        "body-md": ["Figtree", "sans-serif"],
+                        "headline-md": ["Sora", "sans-serif"],
+                        "body-md-bold": ["Figtree", "sans-serif"],
+                        "headline-sm": ["Sora", "sans-serif"],
+                        "caption": ["Figtree", "sans-serif"],
+                        "label-caps": ["Figtree", "sans-serif"],
+                        "body-lg": ["Figtree", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-md": ["22px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "body-md-bold": ["16px", {"lineHeight": "24px", "fontWeight": "500"}],
+                        "headline-sm": ["18px", {"lineHeight": "24px", "fontWeight": "500"}],
+                        "caption": ["13px", {"lineHeight": "19.5px", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "27px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Figtree', sans-serif; background-color: #faf8ff; color: #1B2233; }
+        .sora { font-family: 'Sora', sans-serif; }
+        .bico-shadow { box-shadow: 0 1px 2px 0 rgba(0,0,0,0.05); }
+        .fab-shadow { box-shadow: 0 1px 12px 0 rgba(66, 51, 189, 0.1); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  <style>body{padding-bottom:76px!important}</style></head>
+<body class="bg-background min-h-screen pb-[80px]">
+<!-- Top App Bar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-side h-target-min bg-surface dark:bg-surface-dim border-b border-outline-variant dark:border-outline flat no shadows">
+<div class="flex items-center gap-2">
+<!-- Hummingbird Logo Placeholder -->
+<div class="w-6 h-6 rounded-full bg-primary-container flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">eco</span>
+</div>
+<h1 class="font-headline-md text-headline-md font-bold text-bico-text">BICO</h1>
+</div>
+<div class="flex gap-4">
+<button class="text-on-surface-variant dark:text-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-colors duration-200 active:scale-95 w-10 h-10 flex items-center justify-center rounded-full">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="pt-[64px] px-margin-side max-w-[600px] mx-auto pb-6">
+<!-- Mission Card -->
+<div class="bg-bico-mission-bg rounded-[12px] p-gutter-card mb-unit flex flex-col gap-unit relative bico-shadow mt-4" id="mission-card">
+<button class="absolute top-3 right-3 text-bico-subtext hover:text-bico-text transition-colors" onclick="document.getElementById('mission-card').style.display='none'">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+<h2 class="font-headline-sm text-headline-sm text-bico-text">Sua rede começa aqui</h2>
+<p class="font-body-md text-body-md text-bico-subtext">Adicione 3 pessoas que você confia para ver as indicações delas</p>
+<div class="flex items-center justify-between mt-2">
+<div class="flex items-center gap-1">
+<div class="w-2 h-2 rounded-full bg-primary-container"></div>
+<div class="w-2 h-2 rounded-full bg-outline-variant"></div>
+<div class="w-2 h-2 rounded-full bg-outline-variant"></div>
+<span class="font-caption text-caption text-bico-subtext ml-2">1 de 3</span>
+</div>
+<button class="h-[40px] px-4 rounded-[10px] border border-primary-container text-primary-container font-body-md-bold text-body-md-bold hover:bg-surface-container-low transition-colors">
+                    Buscar pessoas
+                </button>
+</div>
+</div>
+<!-- Feed List -->
+<div class="flex flex-col gap-unit">
+<!-- Card 1: Referral -->
+<article class="bg-bico-card-bg rounded-[12px] p-gutter-card border border-bico-border bico-shadow flex flex-col gap-unit relative">
+<div class="absolute top-4 right-4 text-bico-subtext">
+<button aria-label="Menu" class="hover:text-bico-text transition-colors w-8 h-8 flex items-center justify-center rounded-full">
+<span class="material-symbols-outlined">more_horiz</span>
+</button>
+</div>
+<div class="flex gap-3">
+<img alt="Avatar Ana Martins" class="w-12 h-12 rounded-full object-cover border border-bico-border" data-alt="A close-up portrait of a friendly young woman with curly hair, smiling warmly in a bright, naturally lit outdoor setting. The image should have a modern, high-contrast flat aesthetic, utilizing soft daylight to highlight her approachable demeanor. The background is slightly blurred, focusing entirely on her expressive face. The overall mood is trustworthy and engaging, perfectly suited for a community-driven digital platform." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCn18WMsR_vm1VY6mWfNixLvI60DHrniymr1btuyM1Mu-kWw6VTE-um0AsigBxmtuucch2WKL-ZVmuCAdJbOcxZhBkBmNubO4EuGqId88zjqIgUKtcQqWDc4vziXtPi6fPF5pWl3UmBzp3vRlU8YkV8pdMIITS2JStCXZlte-EtLDDm5Syus7UsnMACNbuWWSEdxRSsgygVlYnLrRtaId1hQ0bNw0oSiNz9ZMJraq4b6PcYQOnNl-9_yBDCNQupqSo4RFGASHl9v_w"/>
+<div class="flex-1 pr-8">
+<p class="font-body-md text-body-md text-bico-text">
+<span class="font-body-md-bold text-body-md-bold">Ana Martins</span> indicou <span class="font-body-md-bold text-body-md-bold">João Pereira</span> · Eletricista
+                        </p>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-bico-amber text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-caption text-caption text-bico-text font-medium">4,8</span>
+<span class="font-caption text-caption text-bico-subtext ml-2">há 2 h</span>
+</div>
+</div>
+</div>
+<p class="font-body-md text-body-md text-bico-subtext mt-2">"Refez toda a parte elétrica da minha casa."</p>
+<!-- Signature: Selo de Indicação -->
+<div class="mt-3 inline-flex items-center bg-bico-selo-bg border border-bico-selo-border rounded-full py-1.5 px-3 self-start">
+<div class="flex -space-x-2 mr-2">
+<img alt="Ana" class="w-5 h-5 rounded-full border border-bico-selo-bg object-cover" data-alt="A tiny thumbnail portrait of the same smiling young woman with curly hair, designed to fit cleanly inside a small UI component. The image is bright and crisp, ensuring high legibility even at a small size. The background is a soft, warm tone that complements her skin. It embodies a cheerful, community-focused vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4HyfhBCsK6QSf_lUMqMMTfsSK32yF0TMgaj01k1krHKiOeLC0fXnte-dM1bD7Oya0IUwxriKhwYVnSMz8OzB3z9rpzI784wn6ZF2uRU1yn7RRuS9zXn0kexmMILrrApJwqVI29Gg4gtjrWULwCAKixMvqykvtadTeMi4tbNbzaaTwbK9BrBFjBgl8g71V8RfGAoIBEzElms8uGRUiGTdJzdnl2VveER_KmvOHcc7DPVqKkcOiZ4L_4Uk3lDWP9VFO4ZIghVun0eQ"/>
+<div class="w-5 h-5 rounded-full bg-surface-variant border border-bico-selo-bg flex items-center justify-center text-[8px] font-bold text-bico-text">
+                            +2
+                        </div>
+</div>
+<span class="font-caption text-caption text-bico-selo-text font-medium text-[12px]">Indicado por Ana e 2 conexões</span>
+</div>
+</article>
+<!-- Card 2: Completed Work -->
+<article class="bg-bico-card-bg rounded-[12px] p-gutter-card border border-bico-border bico-shadow flex flex-col gap-unit relative">
+<div class="absolute top-4 right-4 text-bico-subtext">
+<button aria-label="Menu" class="hover:text-bico-text transition-colors w-8 h-8 flex items-center justify-center rounded-full">
+<span class="material-symbols-outlined">more_horiz</span>
+</button>
+</div>
+<div class="flex gap-3 mb-2">
+<img alt="Avatar Rita Souza" class="w-12 h-12 rounded-full object-cover border border-bico-border" data-alt="A clear, professional portrait of a confident woman in her 40s, with a gentle smile and neat hair. She is photographed in bright, even lighting against a clean, light-colored background, embodying reliability and warmth. The modern, flat twist style is evident in the crisp outlines and solid color rendering. The mood is highly trustworthy and neighborly." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGSkqq9HWaCXo3mNxYY55DWDdZ46OFOVbe4IE4RipcFdAFRpybZL4NBWNrxV91Dy61NsKamz6mNFMg3_Yc4V9I9VbKFMefq9LNk_KTcjnH5wc-2ZwW6i_9hIta9eYOdJI9WY3LfpQx4P9oS_XgoxS8F2OlGiYSqjVWovw-qaJ9VJbsx5Cgtad44Ttu4YHteLLz2eJkckLp3AeqXJrdGjBtneC61WfBMCMXFG-16ENZfJ-0YTiuatSAI_1hvxhjgWU1C6SLoWVO1n0"/>
+<div class="flex-1 pr-8">
+<p class="font-body-md text-body-md text-bico-text">
+<span class="font-body-md-bold text-body-md-bold">Rita Souza</span> · Diarista concluiu um trabalho
+                        </p>
+<span class="font-caption text-caption text-bico-subtext">há 5 h</span>
+</div>
+</div>
+<div class="rounded-[8px] overflow-hidden border border-bico-border mb-2">
+<img alt="Clean kitchen" class="w-full h-[200px] object-cover" data-alt="A wide landscape shot of a spotlessly clean, modern apartment kitchen. The space features sleek white cabinetry, pristine countertops, and stainless steel appliances. Natural light pours in from a large window, highlighting the dust-free surfaces and sparkling floors. The aesthetic is bright, corporate-modern, and highly organized, conveying a sense of fresh cleanliness and professional service." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtBPN88WNtg-N6GKGxAIJa0T2LnWn7JhhxAX26sNE701fkCgkh4oFD2TYu-w4XJEEH0-jH0jkYw4LdG_7k9zj33jzoDq5iGkk0NjAFDvs7owyVEo8W9aAdJRhwvQdQ_8BNRvb8oZNSft_VaL-BIYHA8-a4QU8PAIKUVmcVuajpHcZyC5uzp8Kzq1I2cmiTcQvUHFk0TdPoNlNDaaBAb6toc9fgMmyUnuqnPJuKZqE8wrYzef5_qFTq8ExL406yyED-tzZf4AnIJao"/>
+</div>
+<p class="font-body-md text-body-md text-bico-subtext">Faxina completa em apartamento na Vila Mariana</p>
+</article>
+<!-- Card 3: Compact Connection -->
+<article class="bg-bico-card-bg rounded-[12px] p-3 px-4 border border-bico-border bico-shadow flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full bg-surface-variant border-2 border-bico-card-bg flex items-center justify-center text-bico-subtext">
+<span class="material-symbols-outlined text-[16px]">person</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-surface-variant border-2 border-bico-card-bg flex items-center justify-center text-bico-subtext">
+<span class="material-symbols-outlined text-[16px]">person</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-bico-text text-[14px]">
+<span class="font-body-md-bold text-body-md-bold">Carlos Mendes</span> e <span class="font-body-md-bold text-body-md-bold">Vânia Lopes</span> se conectaram
+                    </p>
+</div>
+<span class="font-caption text-caption text-bico-subtext whitespace-nowrap">ontem</span>
+</article>
+<!-- Card 4: Compact Entry -->
+<article class="bg-bico-card-bg rounded-[12px] p-4 border border-bico-border bico-shadow flex items-center justify-between gap-3">
+<div class="flex items-center gap-3 flex-1 min-w-0">
+<img alt="Avatar Marcos Tavares" class="w-10 h-10 rounded-full object-cover border border-bico-border flex-shrink-0" data-alt="A portrait of a cheerful middle-aged man with a neat beard, wearing a casual work shirt. He is outdoors in soft, diffused light, looking directly at the camera with an approachable, reliable expression. The lighting is high-key to fit a bright, clean UI aesthetic. The overall mood is communal, friendly, and trustworthy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPsCHkuQrlGp_pbBeBShcCYfXhdT0FcrvTpFIl2RTnJHHTQ481J7MYP0IZvvZuln8RRJ6_W6h6F-4e18m3C6ouUffjatGuGFGSyGd3TQ6XcT9YT7tDSYLlV4sJiZk97uOonpgsTIBIRJWfqd5lpdPQ-Vng12MaND-bxiVNkot9iqVmTMmFKGLmVQ0gSMGY26y3VA6sxBwrRP9XVSwEEHATWz3p0LBdRtz6EL0kLCg05GI_p-aXstdZFKt5EoQaq1PUDph9G-jm13E"/>
+<div class="min-w-0 flex-1">
+<p class="font-body-md text-body-md text-bico-text text-[14px] truncate">
+<span class="font-body-md-bold text-body-md-bold">Marcos Tavares</span> entrou no BICO
+                        </p>
+<div class="flex items-center gap-2">
+<p class="font-caption text-caption text-bico-subtext truncate">Pintor em Pinheiros</p>
+<span class="text-[10px] text-bico-subtext">•</span>
+<span class="font-caption text-caption text-bico-subtext whitespace-nowrap">ontem</span>
+</div>
+</div>
+</div>
+<button class="flex-shrink-0 h-[36px] px-3 rounded-[8px] border border-primary-container text-primary-container font-body-md-bold text-[13px] hover:bg-surface-container-low transition-colors">
+                    Ver perfil
+                </button>
+</article>
+</div>
+</main>
+<!-- FAB -->
+<button class="fixed bottom-[80px] right-[16px] z-40 w-14 h-14 bg-primary-container rounded-full flex items-center justify-center text-on-primary fab-shadow hover:brightness-90 transition-all active:scale-95">
+<span class="material-symbols-outlined text-[28px]">add</span>
+</button>
+<!-- Bottom Nav Bar -->
+
+<nav id="bico-tabbar" style="position:fixed;bottom:0;left:0;right:0;z-index:9000;display:flex;justify-content:space-around;align-items:center;height:64px;background:#FAFAFC;border-top:1px solid #E6E6EF;padding-bottom:env(safe-area-inset-bottom);"><a href="feed.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5B4FD6;font-weight:600;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;font-variation-settings:'FILL' 1;">home</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Início</span></a><a href="buscar.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5E6170;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;">search</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Buscar</span></a><a href="rede.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5E6170;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;">group</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Rede</span></a><a href="sino.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5E6170;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;">notifications</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Sino</span></a><a href="meu-perfil.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:#5E6170;flex:1;padding:6px 0;"><span class="material-symbols-outlined" style="font-size:24px;">person</span><span style="font-size:12px;font-family:Figtree,sans-serif;">Perfil</span></a></nav>
+<div id="proto-fab" onclick="document.getElementById('proto-menu').style.display='flex'"
+ style="position:fixed;top:10px;right:10px;z-index:9999;width:34px;height:34px;border-radius:50%;
+ background:#1B2233cc;color:#fff;display:flex;align-items:center;justify-content:center;
+ font-size:16px;cursor:pointer;user-select:none;">&#9776;</div>
+<div id="proto-menu" style="display:none;position:fixed;inset:0;z-index:10000;background:#1B2233ee;
+ color:#fff;flex-direction:column;padding:24px;overflow:auto;font-family:Figtree,sans-serif;">
+ <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+  <strong style="font-family:Sora,sans-serif;font-size:18px;">Protótipo BICO — telas</strong>
+  <span onclick="document.getElementById('proto-menu').style.display='none'"
+   style="cursor:pointer;font-size:26px;line-height:1;">&times;</span></div>
+ <a href="boas-vindas.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Boas-vindas</a><a href="cadastro.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Cadastro</a><a href="setup-perfil.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Setup 1/2</a><a href="setup-prestador.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Setup 2/2</a><a href="feed.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Início (feed)</a><a href="publicar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Publicar trabalho</a><a href="buscar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Buscar</a><a href="resultados.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Resultados</a><a href="resultados-vazio.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Resultados sem rede</a><a href="perfil-prof.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Perfil do prestador</a><a href="confirmar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Confirmar contratação</a><a href="indicar.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Criar indicação</a><a href="rede.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Rede</a><a href="rede-vazia.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Rede vazia</a><a href="buscar-pessoas.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Buscar pessoas</a><a href="perfil-ana.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Perfil de pessoa</a><a href="sino.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Notificações</a><a href="meu-perfil.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Meu perfil</a><a href="minhas-indicacoes.html" style="color:#fff;text-decoration:none;padding:9px 4px;border-bottom:1px solid #ffffff22;font-size:15px;">Minhas indicações</a>
+ <p style="opacity:.6;font-size:12px;margin-top:16px;">Toques em WhatsApp, Ligar, Aceitar etc. mostram
+ uma simulação. Use a barra inferior e os cards para navegar.</p>
+</div>
+<div id="proto-toast" style="display:none;position:fixed;bottom:84px;left:50%;transform:translateX(-50%);
+ z-index:11000;background:#1B2233;color:#fff;padding:10px 18px;border-radius:10px;
+ font-family:Figtree,sans-serif;font-size:14px;max-width:88%;text-align:center;"></div>
+
+<script>
+function go(p){location.href=p;}
+function toast(m){var t=document.getElementById('proto-toast');t.textContent=m;
+ t.style.display='block';clearTimeout(window.__tt);window.__tt=setTimeout(()=>t.style.display='none',2200);}
+function bindText(txt, fn, opts){
+  opts=opts||{};var sel=opts.sel||'button, a, [role=button]';
+  var els=[...document.querySelectorAll(sel)].filter(e=>!e.closest('#proto-menu')&&!e.closest('#bico-tabbar'));
+  var hit=els.filter(e=>e.textContent.replace(/\s+/g,' ').trim().toLowerCase().includes(txt.toLowerCase()));
+  if(!hit.length && opts.any){
+    hit=[...document.querySelectorAll('h1,h2,h3,h4,p,span,div')]
+      .filter(e=>!e.closest('#proto-menu')&&e.children.length<=3&&
+        e.textContent.replace(/\s+/g,' ').trim().toLowerCase().includes(txt.toLowerCase()));
+    hit=hit.slice(0,1).map(e=>opts.card?(e.closest('.rounded-xl,.rounded-2xl,.rounded-lg,[class*=rounded]')||e):e);
+  }
+  hit.slice(0, opts.all?99:1).forEach(e=>{e.style.cursor='pointer';
+    e.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();fn();},true);});
+}
+function bindIcon(name, fn){
+  [...document.querySelectorAll('.material-symbols-outlined')]
+   .filter(e=>e.textContent.trim()===name&&!e.closest('#bico-tabbar')&&!e.closest('#proto-menu'))
+   .forEach(e=>{var t=e.closest('button,a')||e;t.style.cursor='pointer';
+     t.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();fn();},true);});
+}
+document.addEventListener('DOMContentLoaded',function(){
+  bindIcon('arrow_back',()=>history.length>1?history.back():go('feed.html'));
+  bindIcon('close',()=>history.length>1?history.back():go('feed.html'));
+  bindText("Buscar pessoas",function(){go('buscar-pessoas.html')},{});
+  bindText("indicou Jo\u00e3o Pereira",function(){go('perfil-prof.html')},{"any": 1, "card": 1});
+  bindText("Rita Souza",function(){go('perfil-prof.html')},{"any": 1, "card": 1});
+  bindText("Ver perfil",function(){go('perfil-prof.html')},{});
+  bindText("Ana Martins",function(){go('perfil-ana.html')},{"any": 1});
+});
+</script>
+</body></html>
